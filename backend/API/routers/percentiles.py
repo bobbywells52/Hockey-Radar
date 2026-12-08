@@ -55,30 +55,53 @@ def get_player_rates(player: dict) -> dict[str, float]:
         for name, field in STAT_FIELDS.items()
     }
 
-
 async def fetch_league_stats() -> list[dict]:
-    params = {
-        "cayenneExp": (
-            f"seasonId={SEASON_ID} and gameTypeId=2"
-        ),
-        "isAggregate": "true",
-        "isGame": "false",
-        "limit": -1,
-    }
+    players = []
+    start = 0
+    limit = 100
 
     try:
         async with httpx.AsyncClient(timeout=30.0) as client:
-            response = await client.get(
-                NHL_STATS_URL,
-                params=params,
-            )
-            response.raise_for_status()
+            while True:
+                params = {
+                    "cayenneExp": (
+                        f"seasonId={SEASON_ID} and gameTypeId=2"
+                    ),
+                    "isAggregate": "true",
+                    "isGame": "false",
+                    "start": start,
+                    "limit": limit,
+                    "sort": (
+                        '[{"property":"playerId","direction":"ASC"}]'
+                    ),
+                }
 
-        payload = response.json()
-        players = payload["data"]
+                response = await client.get(
+                    NHL_STATS_URL,
+                    params=params,
+                )
+                response.raise_for_status()
 
-        if not isinstance(players, list) or not players:
-            raise ValueError("No league statistics returned")
+                payload = response.json()
+                batch = payload["data"]
+                total = payload["total"]
+
+                if not isinstance(batch, list) or not batch:
+                    raise ValueError(
+                        "Incomplete league statistics returned"
+                    )
+
+                players.extend(batch)
+
+                if len({p["playerId"] for p in players}) != len(players):
+                    raise ValueError("Duplicate skaters returned")
+
+                print(f"Fetched {len(players)} of {total} skaters")
+
+                if len(players) >= total:
+                    break
+
+                start += len(batch)
 
         return players
 
