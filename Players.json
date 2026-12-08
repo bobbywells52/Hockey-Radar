@@ -1,227 +1,1455 @@
 [
   {
-    "playerName": "Leo Carlsson",
-    "playerId": 8484153
+    "playerName": "A.J. Greer",
+    "playerId": 8478421
   },
   {
-    "playerName": "Robby Fabbri",
-    "playerId": 8477952
+    "playerName": "Aaron Ekblad",
+    "playerId": 8477932
   },
   {
-    "playerName": "Cutter Gauthier",
-    "playerId": 8483445
+    "playerName": "Adam Boqvist",
+    "playerId": 8480871
   },
   {
-    "playerName": "Jansen Harkins",
-    "playerId": 8478424
+    "playerName": "Adam Edstrom",
+    "playerId": 8481726
   },
   {
-    "playerName": "Ross Johnston",
-    "playerId": 8477527
+    "playerName": "Adam Engstrom",
+    "playerId": 8483686
+  },
+  {
+    "playerName": "Adam Fantilli",
+    "playerId": 8484166
+  },
+  {
+    "playerName": "Adam Fox",
+    "playerId": 8479323
+  },
+  {
+    "playerName": "Adam Gaudette",
+    "playerId": 8478874
+  },
+  {
+    "playerName": "Adam Henrique",
+    "playerId": 8474641
+  },
+  {
+    "playerName": "Adam Jiricek",
+    "playerId": 8484790
+  },
+  {
+    "playerName": "Adam Klapka",
+    "playerId": 8483609
+  },
+  {
+    "playerName": "Adam Larsson",
+    "playerId": 8476457
+  },
+  {
+    "playerName": "Adam Lowry",
+    "playerId": 8476392
+  },
+  {
+    "playerName": "Adam Pelech",
+    "playerId": 8476917
+  },
+  {
+    "playerName": "Adam Wilsby",
+    "playerId": 8482482
+  },
+  {
+    "playerName": "Adin Hill",
+    "playerId": 8478499
+  },
+  {
+    "playerName": "Adrian Kempe",
+    "playerId": 8477960
+  },
+  {
+    "playerName": "Akil Thomas",
+    "playerId": 8480851
+  },
+  {
+    "playerName": "Akira Schmid",
+    "playerId": 8481033
+  },
+  {
+    "playerName": "Albert Johansson",
+    "playerId": 8481607
+  },
+  {
+    "playerName": "Alberts Smits",
+    "playerId": 8485957
+  },
+  {
+    "playerName": "Alec Martinez",
+    "playerId": 8474166
+  },
+  {
+    "playerName": "Aleksander Barkov",
+    "playerId": 8477493
+  },
+  {
+    "playerName": "Aleksanteri Kaskimaki",
+    "playerId": 8483463
+  },
+  {
+    "playerName": "Aleksei Kolosov",
+    "playerId": 8482783
+  },
+  {
+    "playerName": "Alex DeBrincat",
+    "playerId": 8479337
+  },
+  {
+    "playerName": "Alex Formenton",
+    "playerId": 8480029
+  },
+  {
+    "playerName": "Alex Iafallo",
+    "playerId": 8480113
   },
   {
     "playerName": "Alex Killorn",
     "playerId": 8473986
   },
   {
-    "playerName": "Brett Leason",
-    "playerId": 8481517
+    "playerName": "Alex Laferriere",
+    "playerId": 8482155
   },
   {
-    "playerName": "Isac Lundestrom",
-    "playerId": 8480806
+    "playerName": "Alex Lyon",
+    "playerId": 8479312
   },
   {
-    "playerName": "Brock McGinn",
-    "playerId": 8476934
+    "playerName": "Alex Nedeljkovic",
+    "playerId": 8477968
   },
   {
-    "playerName": "Mason McTavish",
-    "playerId": 8482745
+    "playerName": "Alex Newhook",
+    "playerId": 8481618
   },
   {
-    "playerName": "Ryan Strome",
-    "playerId": 8476458
+    "playerName": "Alex Ovechkin",
+    "playerId": 8471214
   },
   {
-    "playerName": "Troy Terry",
-    "playerId": 8478873
-  },
-  {
-    "playerName": "Frank Vatrano",
-    "playerId": 8478366
-  },
-  {
-    "playerName": "Tim Washe",
-    "playerId": 8485512
-  },
-  {
-    "playerName": "Trevor Zegras",
-    "playerId": 8481533
-  },
-  {
-    "playerName": "Radko Gudas",
-    "playerId": 8475462
-  },
-  {
-    "playerName": "Drew Helleson",
-    "playerId": 8481563
-  },
-  {
-    "playerName": "Oliver Kylington",
-    "playerId": 8478430
-  },
-  {
-    "playerName": "Jackson LaCombe",
-    "playerId": 8481605
-  },
-  {
-    "playerName": "Pavel Mintyukov",
-    "playerId": 8483490
-  },
-  {
-    "playerName": "Ian Moore",
-    "playerId": 8482178
-  },
-  {
-    "playerName": "Jacob Trouba",
-    "playerId": 8476885
-  },
-  {
-    "playerName": "Olen Zellweger",
-    "playerId": 8482803
-  },
-  {
-    "playerName": "Lukas Dostal",
-    "playerId": 8480843
-  },
-  {
-    "playerName": "John Gibson",
-    "playerId": 8476434
-  },
-  {
-    "playerName": "John Beecher",
-    "playerId": 8481556
-  },
-  {
-    "playerName": "Morgan Geekie",
-    "playerId": 8479987
-  },
-  {
-    "playerName": "Mark Kastelic",
-    "playerId": 8480355
-  },
-  {
-    "playerName": "Marat Khusnutdinov",
-    "playerId": 8482177
-  },
-  {
-    "playerName": "Cole Koepke",
-    "playerId": 8481043
-  },
-  {
-    "playerName": "Jakub Lauko",
-    "playerId": 8480880
-  },
-  {
-    "playerName": "Elias Lindholm",
-    "playerId": 8477496
-  },
-  {
-    "playerName": "Casey Mittelstadt",
-    "playerId": 8479999
-  },
-  {
-    "playerName": "David Pastrnak",
-    "playerId": 8477956
-  },
-  {
-    "playerName": "Pavel Zacha",
-    "playerId": 8478401
-  },
-  {
-    "playerName": "Henri Jokiharju",
-    "playerId": 8480035
-  },
-  {
-    "playerName": "Hampus Lindholm",
-    "playerId": 8476854
-  },
-  {
-    "playerName": "Mason Lohrei",
-    "playerId": 8482511
-  },
-  {
-    "playerName": "Charlie McAvoy",
-    "playerId": 8479325
-  },
-  {
-    "playerName": "Andrew Peeke",
-    "playerId": 8479369
-  },
-  {
-    "playerName": "Parker Wotherspoon",
-    "playerId": 8478450
-  },
-  {
-    "playerName": "Nikita Zadorov",
-    "playerId": 8477507
-  },
-  {
-    "playerName": "Joonas Korpisalo",
-    "playerId": 8476914
-  },
-  {
-    "playerName": "Jeremy Swayman",
-    "playerId": 8480280
-  },
-  {
-    "playerName": "Zach Benson",
-    "playerId": 8484145
-  },
-  {
-    "playerName": "Jordan Greenway",
-    "playerId": 8478413
-  },
-  {
-    "playerName": "Peyton Krebs",
-    "playerId": 8481522
-  },
-  {
-    "playerName": "Sam Lafferty",
-    "playerId": 8478043
-  },
-  {
-    "playerName": "Beck Malenstyn",
-    "playerId": 8479359
-  },
-  {
-    "playerName": "Ryan McLeod",
-    "playerId": 8480802
-  },
-  {
-    "playerName": "Josh Norris",
-    "playerId": 8480064
-  },
-  {
-    "playerName": "JJ Peterka",
-    "playerId": 8482175
-  },
-  {
-    "playerName": "Jack Quinn",
-    "playerId": 8482097
-  },
-  {
-    "playerName": "Tage Thompson",
-    "playerId": 8479420
+    "playerName": "Alex Pietrangelo",
+    "playerId": 8474565
   },
   {
     "playerName": "Alex Tuch",
     "playerId": 8477949
   },
   {
-    "playerName": "Jason Zucker",
-    "playerId": 8475722
+    "playerName": "Alex Turcotte",
+    "playerId": 8481532
+  },
+  {
+    "playerName": "Alex Vlasic",
+    "playerId": 8481568
+  },
+  {
+    "playerName": "Alexandar Georgiev",
+    "playerId": 8480382
+  },
+  {
+    "playerName": "Alexander Alexeyev",
+    "playerId": 8480823
+  },
+  {
+    "playerName": "Alexander Holtz",
+    "playerId": 8482125
+  },
+  {
+    "playerName": "Alexander Kerfoot",
+    "playerId": 8477021
+  },
+  {
+    "playerName": "Alexander Nikishin",
+    "playerId": 8482100
+  },
+  {
+    "playerName": "Alexander Petrovic",
+    "playerId": 8475755
+  },
+  {
+    "playerName": "Alexander Romanov",
+    "playerId": 8481014
+  },
+  {
+    "playerName": "Alexander Wennberg",
+    "playerId": 8477505
+  },
+  {
+    "playerName": "Alexandre Carrier",
+    "playerId": 8478851
+  },
+  {
+    "playerName": "Alexandre Texier",
+    "playerId": 8480074
+  },
+  {
+    "playerName": "Alexey Toropchenko",
+    "playerId": 8480281
+  },
+  {
+    "playerName": "Alexis Lafrenière",
+    "playerId": 8482109
+  },
+  {
+    "playerName": "Aliaksei Protas",
+    "playerId": 8481656
+  },
+  {
+    "playerName": "Amadeus Lombardi",
+    "playerId": 8483695
+  },
+  {
+    "playerName": "Anders Lee",
+    "playerId": 8475314
+  },
+  {
+    "playerName": "Andre Burakovsky",
+    "playerId": 8477444
+  },
+  {
+    "playerName": "Andre Lee",
+    "playerId": 8481732
+  },
+  {
+    "playerName": "Andreas Englund",
+    "playerId": 8477971
+  },
+  {
+    "playerName": "Andrei Kuzmenko",
+    "playerId": 8483808
+  },
+  {
+    "playerName": "Andrei Svechnikov",
+    "playerId": 8480830
+  },
+  {
+    "playerName": "Andrei Vasilevskiy",
+    "playerId": 8476883
+  },
+  {
+    "playerName": "Andrew Copp",
+    "playerId": 8477429
+  },
+  {
+    "playerName": "Andrew Mangiapane",
+    "playerId": 8478233
+  },
+  {
+    "playerName": "Andrew Peeke",
+    "playerId": 8479369
+  },
+  {
+    "playerName": "Anthony Beauvillier",
+    "playerId": 8478463
+  },
+  {
+    "playerName": "Anthony Cirelli",
+    "playerId": 8478519
+  },
+  {
+    "playerName": "Anthony Duclair",
+    "playerId": 8477407
+  },
+  {
+    "playerName": "Anthony Mantha",
+    "playerId": 8477511
+  },
+  {
+    "playerName": "Anthony Stolarz",
+    "playerId": 8476932
+  },
+  {
+    "playerName": "Anton Forsberg",
+    "playerId": 8476341
+  },
+  {
+    "playerName": "Anton Frondell",
+    "playerId": 8485391
+  },
+  {
+    "playerName": "Anton Johansson",
+    "playerId": 8483679
+  },
+  {
+    "playerName": "Anton Lundell",
+    "playerId": 8482113
+  },
+  {
+    "playerName": "Anze Kopitar",
+    "playerId": 8471685
+  },
+  {
+    "playerName": "Arber Xhekaj",
+    "playerId": 8482964
+  },
+  {
+    "playerName": "Arseny Gritsyuk",
+    "playerId": 8481721
+  },
+  {
+    "playerName": "Arshdeep Bains",
+    "playerId": 8483395
+  },
+  {
+    "playerName": "Artem Duda",
+    "playerId": 8483436
+  },
+  {
+    "playerName": "Artem Zub",
+    "playerId": 8482245
+  },
+  {
+    "playerName": "Artemi Panarin",
+    "playerId": 8478550
+  },
+  {
+    "playerName": "Arthur Kaliyev",
+    "playerId": 8481560
+  },
+  {
+    "playerName": "Arttu Hyry",
+    "playerId": 8484938
+  },
+  {
+    "playerName": "Artturi Lehkonen",
+    "playerId": 8477476
+  },
+  {
+    "playerName": "Artyom Levshunov",
+    "playerId": 8484783
+  },
+  {
+    "playerName": "Arvid Soderblom",
+    "playerId": 8482821
+  },
+  {
+    "playerName": "Auston Matthews",
+    "playerId": 8479318
+  },
+  {
+    "playerName": "Axel Jonsson-Fjallby",
+    "playerId": 8479536
+  },
+  {
+    "playerName": "Aydar Suniev",
+    "playerId": 8484234
+  },
+  {
+    "playerName": "Barclay Goodrow",
+    "playerId": 8476624
+  },
+  {
+    "playerName": "Barrett Hayton",
+    "playerId": 8480849
+  },
+  {
+    "playerName": "Beck Malenstyn",
+    "playerId": 8479359
+  },
+  {
+    "playerName": "Beckett Sennecke",
+    "playerId": 8484762
+  },
+  {
+    "playerName": "Ben Chiarot",
+    "playerId": 8475279
+  },
+  {
+    "playerName": "Ben Hutton",
+    "playerId": 8477018
+  },
+  {
+    "playerName": "Ben Jones",
+    "playerId": 8480259
+  },
+  {
+    "playerName": "Ben Kindel",
+    "playerId": 8485414
+  },
+  {
+    "playerName": "Ben Meyers",
+    "playerId": 8483570
+  },
+  {
+    "playerName": "Berkly Catton",
+    "playerId": 8484800
+  },
+  {
+    "playerName": "Blake Coleman",
+    "playerId": 8476399
+  },
+  {
+    "playerName": "Blake Lizotte",
+    "playerId": 8481481
+  },
+  {
+    "playerName": "Bo Horvat",
+    "playerId": 8477500
+  },
+  {
+    "playerName": "Bobby Brink",
+    "playerId": 8481553
+  },
+  {
+    "playerName": "Bobby McMann",
+    "playerId": 8482259
+  },
+  {
+    "playerName": "Bokondji Imama",
+    "playerId": 8478147
+  },
+  {
+    "playerName": "Boone Jenner",
+    "playerId": 8476432
+  },
+  {
+    "playerName": "Bowen Byram",
+    "playerId": 8481524
+  },
+  {
+    "playerName": "Brad Lambert",
+    "playerId": 8483471
+  },
+  {
+    "playerName": "Brad Marchand",
+    "playerId": 8473419
+  },
+  {
+    "playerName": "Braden Schneider",
+    "playerId": 8482073
+  },
+  {
+    "playerName": "Brady Skjei",
+    "playerId": 8476869
+  },
+  {
+    "playerName": "Brady Tkachuk",
+    "playerId": 8480801
+  },
+  {
+    "playerName": "Braeden Bowman",
+    "playerId": 8483890
+  },
+  {
+    "playerName": "Brandon Carlo",
+    "playerId": 8478443
+  },
+  {
+    "playerName": "Brandon Duhaime",
+    "playerId": 8479520
+  },
+  {
+    "playerName": "Brandon Hagel",
+    "playerId": 8479542
+  },
+  {
+    "playerName": "Brandon Montour",
+    "playerId": 8477986
+  },
+  {
+    "playerName": "Brandon Saad",
+    "playerId": 8476438
+  },
+  {
+    "playerName": "Brandon Tanev",
+    "playerId": 8479293
+  },
+  {
+    "playerName": "Brandt Clarke",
+    "playerId": 8482730
+  },
+  {
+    "playerName": "Brayden McNabb",
+    "playerId": 8475188
+  },
+  {
+    "playerName": "Brayden Pachal",
+    "playerId": 8481167
+  },
+  {
+    "playerName": "Brayden Point",
+    "playerId": 8478010
+  },
+  {
+    "playerName": "Brayden Schenn",
+    "playerId": 8475170
+  },
+  {
+    "playerName": "Brayden Yager",
+    "playerId": 8484242
+  },
+  {
+    "playerName": "Brendan Gallagher",
+    "playerId": 8475848
+  },
+  {
+    "playerName": "Brendan Gaunce",
+    "playerId": 8476867
+  },
+  {
+    "playerName": "Brendan Smith",
+    "playerId": 8474090
+  },
+  {
+    "playerName": "Brenden Dillon",
+    "playerId": 8475455
+  },
+  {
+    "playerName": "Brennan Othmann",
+    "playerId": 8482747
+  },
+  {
+    "playerName": "Brent Burns",
+    "playerId": 8470613
+  },
+  {
+    "playerName": "Brett Berard",
+    "playerId": 8482132
+  },
+  {
+    "playerName": "Brett Howden",
+    "playerId": 8479353
+  },
+  {
+    "playerName": "Brett Kulak",
+    "playerId": 8476967
+  },
+  {
+    "playerName": "Brett Leason",
+    "playerId": 8481517
+  },
+  {
+    "playerName": "Brett Pesce",
+    "playerId": 8477488
+  },
+  {
+    "playerName": "Brian Dumoulin",
+    "playerId": 8475208
+  },
+  {
+    "playerName": "Brian Halonen",
+    "playerId": 8483531
+  },
+  {
+    "playerName": "Brock Boeser",
+    "playerId": 8478444
+  },
+  {
+    "playerName": "Brock Faber",
+    "playerId": 8482122
+  },
+  {
+    "playerName": "Brock McGinn",
+    "playerId": 8476934
+  },
+  {
+    "playerName": "Brock Nelson",
+    "playerId": 8475754
+  },
+  {
+    "playerName": "Bryan Rust",
+    "playerId": 8475810
+  },
+  {
+    "playerName": "Cale Makar",
+    "playerId": 8480069
+  },
+  {
+    "playerName": "Callahan Burke",
+    "playerId": 8482250
+  },
+  {
+    "playerName": "Calle Jarnkrok",
+    "playerId": 8475714
+  },
+  {
+    "playerName": "Calum Ritchie",
+    "playerId": 8484221
+  },
+  {
+    "playerName": "Calvin de Haan",
+    "playerId": 8475177
+  },
+  {
+    "playerName": "Calvin Pickard",
+    "playerId": 8475717
+  },
+  {
+    "playerName": "Cam Atkinson",
+    "playerId": 8474715
+  },
+  {
+    "playerName": "Cam Dineen",
+    "playerId": 8479341
+  },
+  {
+    "playerName": "Cam Fowler",
+    "playerId": 8475764
+  },
+  {
+    "playerName": "Cam Lund",
+    "playerId": 8483481
+  },
+  {
+    "playerName": "Cam Talbot",
+    "playerId": 8475660
+  },
+  {
+    "playerName": "Cam York",
+    "playerId": 8481546
+  },
+  {
+    "playerName": "Cameron Crotty",
+    "playerId": 8480075
+  },
+  {
+    "playerName": "Carl Grundstrom",
+    "playerId": 8479336
+  },
+  {
+    "playerName": "Carl Lindbom",
+    "playerId": 8482761
+  },
+  {
+    "playerName": "Carson Lambos",
+    "playerId": 8482781
+  },
+  {
+    "playerName": "Carson Soucy",
+    "playerId": 8477369
+  },
+  {
+    "playerName": "Carter Mazur",
+    "playerId": 8482802
+  },
+  {
+    "playerName": "Carter Verhaeghe",
+    "playerId": 8477409
+  },
+  {
+    "playerName": "Carter Yakemchuk",
+    "playerId": 8484759
+  },
+  {
+    "playerName": "Casey Cizikas",
+    "playerId": 8475231
+  },
+  {
+    "playerName": "Casey DeSmith",
+    "playerId": 8479193
+  },
+  {
+    "playerName": "Casey Mittelstadt",
+    "playerId": 8479999
+  },
+  {
+    "playerName": "Chandler Stephenson",
+    "playerId": 8476905
+  },
+  {
+    "playerName": "Charle-Edouard D'Astous",
+    "playerId": 8480426
+  },
+  {
+    "playerName": "Charlie Coyle",
+    "playerId": 8475745
+  },
+  {
+    "playerName": "Charlie Lindgren",
+    "playerId": 8479292
+  },
+  {
+    "playerName": "Charlie McAvoy",
+    "playerId": 8479325
+  },
+  {
+    "playerName": "Chris Driedger",
+    "playerId": 8476904
+  },
+  {
+    "playerName": "Chris Kreider",
+    "playerId": 8475184
+  },
+  {
+    "playerName": "Chris Tanev",
+    "playerId": 8475690
+  },
+  {
+    "playerName": "Christian Dvorak",
+    "playerId": 8477989
+  },
+  {
+    "playerName": "Christian Fischer",
+    "playerId": 8478432
+  },
+  {
+    "playerName": "Claude Giroux",
+    "playerId": 8473512
+  },
+  {
+    "playerName": "Clay Stevenson",
+    "playerId": 8483532
+  },
+  {
+    "playerName": "Clayton Keller",
+    "playerId": 8479343
+  },
+  {
+    "playerName": "Cody Ceci",
+    "playerId": 8476879
+  },
+  {
+    "playerName": "Cody Glass",
+    "playerId": 8479996
+  },
+  {
+    "playerName": "Cole Caufield",
+    "playerId": 8481540
+  },
+  {
+    "playerName": "Cole Hutson",
+    "playerId": 8484873
+  },
+  {
+    "playerName": "Cole Knuble",
+    "playerId": 8483787
+  },
+  {
+    "playerName": "Cole Koepke",
+    "playerId": 8481043
+  },
+  {
+    "playerName": "Cole Perfetti",
+    "playerId": 8482149
+  },
+  {
+    "playerName": "Cole Schwindt",
+    "playerId": 8481655
+  },
+  {
+    "playerName": "Cole Sillinger",
+    "playerId": 8482705
+  },
+  {
+    "playerName": "Cole Smith",
+    "playerId": 8482062
+  },
+  {
+    "playerName": "Colin Blackwell",
+    "playerId": 8476278
+  },
+  {
+    "playerName": "Colin Miller",
+    "playerId": 8476525
+  },
+  {
+    "playerName": "Collin Graf",
+    "playerId": 8484911
+  },
+  {
+    "playerName": "Colton Dach",
+    "playerId": 8482703
+  },
+  {
+    "playerName": "Colton Parayko",
+    "playerId": 8476892
+  },
+  {
+    "playerName": "Colton Sissons",
+    "playerId": 8476925
+  },
+  {
+    "playerName": "Colton White",
+    "playerId": 8478841
+  },
+  {
+    "playerName": "Connor Bedard",
+    "playerId": 8484144
+  },
+  {
+    "playerName": "Connor Brown",
+    "playerId": 8477015
+  },
+  {
+    "playerName": "Connor Clifton",
+    "playerId": 8477365
+  },
+  {
+    "playerName": "Connor Dewar",
+    "playerId": 8480980
+  },
+  {
+    "playerName": "Connor Hellebuyck",
+    "playerId": 8476945
+  },
+  {
+    "playerName": "Connor McDavid",
+    "playerId": 8478402
+  },
+  {
+    "playerName": "Connor McMichael",
+    "playerId": 8481580
+  },
+  {
+    "playerName": "Connor Murphy",
+    "playerId": 8476473
+  },
+  {
+    "playerName": "Connor Zary",
+    "playerId": 8482074
+  },
+  {
+    "playerName": "Conor Garland",
+    "playerId": 8478856
+  },
+  {
+    "playerName": "Conor Geekie",
+    "playerId": 8483447
+  },
+  {
+    "playerName": "Conor Timmins",
+    "playerId": 8479982
+  },
+  {
+    "playerName": "Corey Perry",
+    "playerId": 8470621
+  },
+  {
+    "playerName": "Craig Smith",
+    "playerId": 8475225
+  },
+  {
+    "playerName": "Curtis Lazar",
+    "playerId": 8477508
+  },
+  {
+    "playerName": "Cutter Gauthier",
+    "playerId": 8483445
+  },
+  {
+    "playerName": "Daemon Hunt",
+    "playerId": 8482094
+  },
+  {
+    "playerName": "Dakota Joshua",
+    "playerId": 8478057
+  },
+  {
+    "playerName": "Dakota Mermis",
+    "playerId": 8477541
+  },
+  {
+    "playerName": "Dalibor Dvorsky",
+    "playerId": 8484164
+  },
+  {
+    "playerName": "Damon Severson",
+    "playerId": 8476923
+  },
+  {
+    "playerName": "Dan Vladar",
+    "playerId": 8478435
+  },
+  {
+    "playerName": "Daniel Sprong",
+    "playerId": 8478466
+  },
+  {
+    "playerName": "Daniil But",
+    "playerId": 8484388
+  },
+  {
+    "playerName": "Daniil Miromanov",
+    "playerId": 8482624
+  },
+  {
+    "playerName": "Daniil Tarasov",
+    "playerId": 8480193
+  },
+  {
+    "playerName": "Danila Yurov",
+    "playerId": 8483525
+  },
+  {
+    "playerName": "Dante Fabbro",
+    "playerId": 8479371
+  },
+  {
+    "playerName": "Danton Heinen",
+    "playerId": 8478046
+  },
+  {
+    "playerName": "Darcy Kuemper",
+    "playerId": 8475311
+  },
+  {
+    "playerName": "Darnell Nurse",
+    "playerId": 8477498
+  },
+  {
+    "playerName": "Darren Raddysh",
+    "playerId": 8478178
+  },
+  {
+    "playerName": "David Gustafsson",
+    "playerId": 8481019
+  },
+  {
+    "playerName": "David Jiricek",
+    "playerId": 8483460
+  },
+  {
+    "playerName": "David Kampf",
+    "playerId": 8480144
+  },
+  {
+    "playerName": "David Pastrnak",
+    "playerId": 8477956
+  },
+  {
+    "playerName": "David Perron",
+    "playerId": 8474102
+  },
+  {
+    "playerName": "David Rittich",
+    "playerId": 8479496
+  },
+  {
+    "playerName": "David Savard",
+    "playerId": 8475233
+  },
+  {
+    "playerName": "David Spacek",
+    "playerId": 8483766
+  },
+  {
+    "playerName": "Dawson Mercer",
+    "playerId": 8482110
+  },
+  {
+    "playerName": "Declan Carlile",
+    "playerId": 8483398
+  },
+  {
+    "playerName": "Declan Chisholm",
+    "playerId": 8480990
+  },
+  {
+    "playerName": "Dennis Cholowski",
+    "playerId": 8479395
+  },
+  {
+    "playerName": "Dennis Gilbert",
+    "playerId": 8478502
+  },
+  {
+    "playerName": "Denton Mateychuk",
+    "playerId": 8483485
+  },
+  {
+    "playerName": "Denver Barkey",
+    "playerId": 8484142
+  },
+  {
+    "playerName": "Derek Forbort",
+    "playerId": 8475762
+  },
+  {
+    "playerName": "Derek Ryan",
+    "playerId": 8478585
+  },
+  {
+    "playerName": "Devin Kaplan",
+    "playerId": 8483461
+  },
+  {
+    "playerName": "Devin Shore",
+    "playerId": 8476913
+  },
+  {
+    "playerName": "Devon Toews",
+    "playerId": 8478038
+  },
+  {
+    "playerName": "Dmitri Simashev",
+    "playerId": 8484386
+  },
+  {
+    "playerName": "Dmitri Voronkov",
+    "playerId": 8481716
+  },
+  {
+    "playerName": "Dmitry Kulikov",
+    "playerId": 8475179
+  },
+  {
+    "playerName": "Dmitry Orlov",
+    "playerId": 8475200
+  },
+  {
+    "playerName": "Dominic Toninato",
+    "playerId": 8476952
+  },
+  {
+    "playerName": "Dougie Hamilton",
+    "playerId": 8476462
+  },
+  {
+    "playerName": "Drake Batherson",
+    "playerId": 8480208
+  },
+  {
+    "playerName": "Drew Doughty",
+    "playerId": 8474563
+  },
+  {
+    "playerName": "Drew Helleson",
+    "playerId": 8481563
+  },
+  {
+    "playerName": "Drew O'Connor",
+    "playerId": 8482055
+  },
+  {
+    "playerName": "Dustin Wolf",
+    "playerId": 8481692
+  },
+  {
+    "playerName": "Dylan Coghlan",
+    "playerId": 8479639
+  },
+  {
+    "playerName": "Dylan Cozens",
+    "playerId": 8481528
+  },
+  {
+    "playerName": "Dylan DeMelo",
+    "playerId": 8476331
+  },
+  {
+    "playerName": "Dylan Guenther",
+    "playerId": 8482699
+  },
+  {
+    "playerName": "Dylan Holloway",
+    "playerId": 8482077
+  },
+  {
+    "playerName": "Dylan Larkin",
+    "playerId": 8477946
+  },
+  {
+    "playerName": "Dylan McIlrath",
+    "playerId": 8475795
+  },
+  {
+    "playerName": "Dylan Samberg",
+    "playerId": 8480049
+  },
+  {
+    "playerName": "Dylan Strome",
+    "playerId": 8478440
+  },
+  {
+    "playerName": "Dysin Mayo",
+    "playerId": 8478062
+  },
+  {
+    "playerName": "Easton Cowan",
+    "playerId": 8484158
+  },
+  {
+    "playerName": "Eeli Tolvanen",
+    "playerId": 8480009
+  },
+  {
+    "playerName": "Eetu Luostarinen",
+    "playerId": 8480185
+  },
+  {
+    "playerName": "Egor Chinakhov",
+    "playerId": 8482475
+  },
+  {
+    "playerName": "Egor Zamula",
+    "playerId": 8481178
+  },
+  {
+    "playerName": "Elias Lindholm",
+    "playerId": 8477496
+  },
+  {
+    "playerName": "Elias Pettersson",
+    "playerId": 8480012
+  },
+  {
+    "playerName": "Elias Pettersson",
+    "playerId": 8483678
+  },
+  {
+    "playerName": "Elias Salomonsson",
+    "playerId": 8483510
+  },
+  {
+    "playerName": "Elvis Merzlikins",
+    "playerId": 8478007
+  },
+  {
+    "playerName": "Emil Heineman",
+    "playerId": 8482476
+  },
+  {
+    "playerName": "Emil Lilleberg",
+    "playerId": 8482929
+  },
+  {
+    "playerName": "Emmitt Finnie",
+    "playerId": 8484471
+  },
+  {
+    "playerName": "Eric Comrie",
+    "playerId": 8477480
+  },
+  {
+    "playerName": "Eric Pohlkamp",
+    "playerId": 8484421
+  },
+  {
+    "playerName": "Eric Robinson",
+    "playerId": 8480762
+  },
+  {
+    "playerName": "Erik Cernak",
+    "playerId": 8478416
+  },
+  {
+    "playerName": "Erik Gudbranson",
+    "playerId": 8475790
+  },
+  {
+    "playerName": "Erik Gustafsson",
+    "playerId": 8476979
+  },
+  {
+    "playerName": "Erik Haula",
+    "playerId": 8475287
+  },
+  {
+    "playerName": "Erik Johnson",
+    "playerId": 8473446
+  },
+  {
+    "playerName": "Erik Karlsson",
+    "playerId": 8474578
+  },
+  {
+    "playerName": "Esa Lindell",
+    "playerId": 8476902
+  },
+  {
+    "playerName": "Ethan Bear",
+    "playerId": 8478451
+  },
+  {
+    "playerName": "Ethan Del Mastro",
+    "playerId": 8482807
+  },
+  {
+    "playerName": "Ethen Frank",
+    "playerId": 8483573
+  },
+  {
+    "playerName": "Evan Bouchard",
+    "playerId": 8480803
+  },
+  {
+    "playerName": "Evan Rodrigues",
+    "playerId": 8478542
+  },
+  {
+    "playerName": "Evander Kane",
+    "playerId": 8475169
+  },
+  {
+    "playerName": "Evgeni Malkin",
+    "playerId": 8471215
+  },
+  {
+    "playerName": "Evgenii Dadonov",
+    "playerId": 8474149
+  },
+  {
+    "playerName": "Fabian Zetterlund",
+    "playerId": 8480188
+  },
+  {
+    "playerName": "Fedor Svechkov",
+    "playerId": 8482768
+  },
+  {
+    "playerName": "Filip Chytil",
+    "playerId": 8480078
+  },
+  {
+    "playerName": "Filip Forsberg",
+    "playerId": 8476887
+  },
+  {
+    "playerName": "Filip Gustavsson",
+    "playerId": 8479406
+  },
+  {
+    "playerName": "Filip Hallander",
+    "playerId": 8480842
+  },
+  {
+    "playerName": "Filip Hronek",
+    "playerId": 8479425
+  },
+  {
+    "playerName": "Florian Xhekaj",
+    "playerId": 8484403
+  },
+  {
+    "playerName": "Frank Nazar",
+    "playerId": 8483493
+  },
+  {
+    "playerName": "Frank Vatrano",
+    "playerId": 8478366
+  },
+  {
+    "playerName": "Fraser Minten",
+    "playerId": 8483489
+  },
+  {
+    "playerName": "Freddy Gaudreau",
+    "playerId": 8477919
+  },
+  {
+    "playerName": "Frederic Brunet",
+    "playerId": 8483017
+  },
+  {
+    "playerName": "Frederik Andersen",
+    "playerId": 8475883
+  },
+  {
+    "playerName": "Gabe Perreault",
+    "playerId": 8484210
+  },
+  {
+    "playerName": "Gabriel Landeskog",
+    "playerId": 8476455
+  },
+  {
+    "playerName": "Gabriel Vilardi",
+    "playerId": 8480014
+  },
+  {
+    "playerName": "Gage Goncalves",
+    "playerId": 8482201
+  },
+  {
+    "playerName": "Garnet Hathaway",
+    "playerId": 8477903
+  },
+  {
+    "playerName": "Gavin McKenna",
+    "playerId": 8486067
+  },
+  {
+    "playerName": "Georgi Romanov",
+    "playerId": 8484312
+  },
+  {
+    "playerName": "Gustav Forsling",
+    "playerId": 8478055
+  },
+  {
+    "playerName": "Gustav Nyquist",
+    "playerId": 8474679
+  },
+  {
+    "playerName": "Hampus Lindholm",
+    "playerId": 8476854
+  },
+  {
+    "playerName": "Hayden Hodgson",
+    "playerId": 8478173
+  },
+  {
+    "playerName": "Haydn Fleury",
+    "playerId": 8477938
+  },
+  {
+    "playerName": "Hendrix Lapierre",
+    "playerId": 8482148
+  },
+  {
+    "playerName": "Henri Jokiharju",
+    "playerId": 8480035
+  },
+  {
+    "playerName": "Henry Thrun",
+    "playerId": 8481567
+  },
+  {
+    "playerName": "Hudson Fasching",
+    "playerId": 8477392
+  },
+  {
+    "playerName": "Hunter Haight",
+    "playerId": 8483452
+  },
+  {
+    "playerName": "Ian Cole",
+    "playerId": 8474013
+  },
+  {
+    "playerName": "Ian Moore",
+    "playerId": 8482178
+  },
+  {
+    "playerName": "Igor Chernyshov",
+    "playerId": 8484994
+  },
+  {
+    "playerName": "Igor Shesterkin",
+    "playerId": 8478048
+  },
+  {
+    "playerName": "Ilya Lyubushkin",
+    "playerId": 8480950
+  },
+  {
+    "playerName": "Ilya Mikheyev",
+    "playerId": 8481624
+  },
+  {
+    "playerName": "Ilya Protas",
+    "playerId": 8484999
+  },
+  {
+    "playerName": "Ilya Samsonov",
+    "playerId": 8478492
+  },
+  {
+    "playerName": "Ilya Solovyov",
+    "playerId": 8482470
+  },
+  {
+    "playerName": "Ilya Sorokin",
+    "playerId": 8478009
+  },
+  {
+    "playerName": "Isaac Howard",
+    "playerId": 8483455
+  },
+  {
+    "playerName": "Isaac Poulter",
+    "playerId": 8483659
+  },
+  {
+    "playerName": "Isaak Phillips",
+    "playerId": 8482192
+  },
+  {
+    "playerName": "Isac Lundestrom",
+    "playerId": 8480806
+  },
+  {
+    "playerName": "Isak Rosén",
+    "playerId": 8482765
+  },
+  {
+    "playerName": "Ivan Barbashev",
+    "playerId": 8477964
+  },
+  {
+    "playerName": "Ivan Demidov",
+    "playerId": 8484984
+  },
+  {
+    "playerName": "Ivan Fedotov",
+    "playerId": 8478905
+  },
+  {
+    "playerName": "Ivan Provorov",
+    "playerId": 8478500
+  },
+  {
+    "playerName": "Ivar Stenberg",
+    "playerId": 8486103
+  },
+  {
+    "playerName": "J.J. Moser",
+    "playerId": 8482655
+  },
+  {
+    "playerName": "J.T. Compher",
+    "playerId": 8477456
+  },
+  {
+    "playerName": "J.T. Miller",
+    "playerId": 8476468
+  },
+  {
+    "playerName": "Jaccob Slavin",
+    "playerId": 8476958
+  },
+  {
+    "playerName": "Jack Drury",
+    "playerId": 8480835
+  },
+  {
+    "playerName": "Jack Eichel",
+    "playerId": 8478403
+  },
+  {
+    "playerName": "Jack Hughes",
+    "playerId": 8481559
+  },
+  {
+    "playerName": "Jack Johnson",
+    "playerId": 8471677
+  },
+  {
+    "playerName": "Jack McBain",
+    "playerId": 8480855
+  },
+  {
+    "playerName": "Jack Quinn",
+    "playerId": 8482097
+  },
+  {
+    "playerName": "Jack Roslovic",
+    "playerId": 8478458
+  },
+  {
+    "playerName": "Jack St. Ivany",
+    "playerId": 8481030
+  },
+  {
+    "playerName": "Jack Williams",
+    "playerId": 8485469
+  },
+  {
+    "playerName": "Jackson Blake",
+    "playerId": 8482809
+  },
+  {
+    "playerName": "Jackson LaCombe",
+    "playerId": 8481605
   },
   {
     "playerName": "Jacob Bernard-Docker",
@@ -232,1356 +1460,468 @@
     "playerId": 8480196
   },
   {
-    "playerName": "Bowen Byram",
-    "playerId": 8481524
+    "playerName": "Jacob Markstrom",
+    "playerId": 8474593
   },
   {
-    "playerName": "Connor Clifton",
-    "playerId": 8477365
+    "playerName": "Jacob Melanson",
+    "playerId": 8482874
   },
   {
-    "playerName": "Rasmus Dahlin",
-    "playerId": 8480839
-  },
-  {
-    "playerName": "Owen Power",
-    "playerId": 8482671
-  },
-  {
-    "playerName": "Mattias Samuelsson",
-    "playerId": 8480807
-  },
-  {
-    "playerName": "Ukko-Pekka Luukkonen",
-    "playerId": 8480045
-  },
-  {
-    "playerName": "James Reimer",
-    "playerId": 8473503
-  },
-  {
-    "playerName": "Mikael Backlund",
-    "playerId": 8474150
-  },
-  {
-    "playerName": "Blake Coleman",
-    "playerId": 8476399
-  },
-  {
-    "playerName": "Matt Coronato",
-    "playerId": 8482679
-  },
-  {
-    "playerName": "Joel Farabee",
-    "playerId": 8480797
-  },
-  {
-    "playerName": "Morgan Frost",
-    "playerId": 8480028
-  },
-  {
-    "playerName": "Jonathan Huberdeau",
-    "playerId": 8476456
-  },
-  {
-    "playerName": "Nazem Kadri",
-    "playerId": 8475172
-  },
-  {
-    "playerName": "Justin Kirkland",
-    "playerId": 8477993
-  },
-  {
-    "playerName": "Ryan Lomberg",
-    "playerId": 8479066
-  },
-  {
-    "playerName": "Anthony Mantha",
-    "playerId": 8477511
-  },
-  {
-    "playerName": "Martin Pospisil",
-    "playerId": 8481028
-  },
-  {
-    "playerName": "Kevin Rooney",
-    "playerId": 8479291
-  },
-  {
-    "playerName": "Yegor Sharangovich",
-    "playerId": 8481068
-  },
-  {
-    "playerName": "Aydar Suniev",
-    "playerId": 8484234
-  },
-  {
-    "playerName": "Connor Zary",
-    "playerId": 8482074
-  },
-  {
-    "playerName": "Rasmus Andersson",
-    "playerId": 8478397
-  },
-  {
-    "playerName": "Kevin Bahl",
-    "playerId": 8480860
-  },
-  {
-    "playerName": "Jake Bean",
-    "playerId": 8479402
-  },
-  {
-    "playerName": "Joel Hanley",
-    "playerId": 8477810
-  },
-  {
-    "playerName": "Daniil Miromanov",
-    "playerId": 8482624
-  },
-  {
-    "playerName": "Brayden Pachal",
-    "playerId": 8481167
-  },
-  {
-    "playerName": "Zayne Parekh",
-    "playerId": 8484768
-  },
-  {
-    "playerName": "Ilya Solovyov",
-    "playerId": 8482470
-  },
-  {
-    "playerName": "MacKenzie Weegar",
-    "playerId": 8477346
-  },
-  {
-    "playerName": "Dan Vladar",
-    "playerId": 8478435
-  },
-  {
-    "playerName": "Dustin Wolf",
-    "playerId": 8481692
-  },
-  {
-    "playerName": "Sebastian Aho",
-    "playerId": 8478427
-  },
-  {
-    "playerName": "Jackson Blake",
-    "playerId": 8482809
-  },
-  {
-    "playerName": "William Carrier",
-    "playerId": 8477478
-  },
-  {
-    "playerName": "Taylor Hall",
-    "playerId": 8475791
-  },
-  {
-    "playerName": "Mark Jankowski",
-    "playerId": 8476873
-  },
-  {
-    "playerName": "Seth Jarvis",
-    "playerId": 8482093
-  },
-  {
-    "playerName": "Tyson Jost",
-    "playerId": 8479370
-  },
-  {
-    "playerName": "Jesperi Kotkaniemi",
-    "playerId": 8480829
-  },
-  {
-    "playerName": "Jordan Martinook",
-    "playerId": 8476921
-  },
-  {
-    "playerName": "Eric Robinson",
-    "playerId": 8480762
-  },
-  {
-    "playerName": "Jack Roslovic",
-    "playerId": 8478458
-  },
-  {
-    "playerName": "Jordan Staal",
-    "playerId": 8473533
-  },
-  {
-    "playerName": "Logan Stankoven",
-    "playerId": 8482702
-  },
-  {
-    "playerName": "Andrei Svechnikov",
-    "playerId": 8480830
-  },
-  {
-    "playerName": "Brent Burns",
-    "playerId": 8470613
-  },
-  {
-    "playerName": "Jalen Chatfield",
-    "playerId": 8478970
-  },
-  {
-    "playerName": "Shayne Gostisbehere",
-    "playerId": 8476906
-  },
-  {
-    "playerName": "Dmitry Orlov",
-    "playerId": 8475200
-  },
-  {
-    "playerName": "Jaccob Slavin",
-    "playerId": 8476958
-  },
-  {
-    "playerName": "Riley Stillman",
-    "playerId": 8479388
-  },
-  {
-    "playerName": "Sean Walker",
-    "playerId": 8480336
-  },
-  {
-    "playerName": "Frederik Andersen",
-    "playerId": 8475883
-  },
-  {
-    "playerName": "Pyotr Kochetkov",
-    "playerId": 8481611
-  },
-  {
-    "playerName": "Connor Bedard",
-    "playerId": 8484144
-  },
-  {
-    "playerName": "Tyler Bertuzzi",
-    "playerId": 8477479
-  },
-  {
-    "playerName": "Jason Dickinson",
-    "playerId": 8477450
-  },
-  {
-    "playerName": "Ryan Donato",
-    "playerId": 8477987
-  },
-  {
-    "playerName": "Nick Foligno",
-    "playerId": 8473422
-  },
-  {
-    "playerName": "Ryan Greene",
-    "playerId": 8483450
-  },
-  {
-    "playerName": "Philipp Kurashev",
-    "playerId": 8480798
-  },
-  {
-    "playerName": "Patrick Maroon",
-    "playerId": 8474034
-  },
-  {
-    "playerName": "Ilya Mikheyev",
-    "playerId": 8481624
-  },
-  {
-    "playerName": "Oliver Moore",
-    "playerId": 8484197
-  },
-  {
-    "playerName": "Frank Nazar",
-    "playerId": 8483493
-  },
-  {
-    "playerName": "Lukas Reichel",
-    "playerId": 8482117
-  },
-  {
-    "playerName": "Landon Slaggert",
-    "playerId": 8482172
-  },
-  {
-    "playerName": "Teuvo Teravainen",
-    "playerId": 8476882
-  },
-  {
-    "playerName": "Joe Veleno",
-    "playerId": 8480813
-  },
-  {
-    "playerName": "TJ Brodie",
-    "playerId": 8474673
-  },
-  {
-    "playerName": "Louis Crevier",
-    "playerId": 8481806
-  },
-  {
-    "playerName": "Wyatt Kaiser",
-    "playerId": 8482176
-  },
-  {
-    "playerName": "Artyom Levshunov",
-    "playerId": 8484783
-  },
-  {
-    "playerName": "Alec Martinez",
-    "playerId": 8474166
-  },
-  {
-    "playerName": "Connor Murphy",
-    "playerId": 8476473
-  },
-  {
-    "playerName": "Sam Rinzel",
-    "playerId": 8483506
-  },
-  {
-    "playerName": "Alex Vlasic",
-    "playerId": 8481568
-  },
-  {
-    "playerName": "Spencer Knight",
-    "playerId": 8481519
-  },
-  {
-    "playerName": "Arvid Soderblom",
-    "playerId": 8482821
-  },
-  {
-    "playerName": "Ross Colton",
-    "playerId": 8479525
-  },
-  {
-    "playerName": "Charlie Coyle",
-    "playerId": 8475745
-  },
-  {
-    "playerName": "Jonathan Drouin",
-    "playerId": 8477494
-  },
-  {
-    "playerName": "Jack Drury",
-    "playerId": 8480835
-  },
-  {
-    "playerName": "Parker Kelly",
-    "playerId": 8480448
-  },
-  {
-    "playerName": "Joel Kiviranta",
-    "playerId": 8481641
-  },
-  {
-    "playerName": "Gabriel Landeskog",
-    "playerId": 8476455
-  },
-  {
-    "playerName": "Artturi Lehkonen",
-    "playerId": 8477476
-  },
-  {
-    "playerName": "Nathan MacKinnon",
-    "playerId": 8477492
-  },
-  {
-    "playerName": "Martin Necas",
-    "playerId": 8480039
-  },
-  {
-    "playerName": "Brock Nelson",
-    "playerId": 8475754
-  },
-  {
-    "playerName": "Valeri Nichushkin",
-    "playerId": 8477501
-  },
-  {
-    "playerName": "Logan O'Connor",
-    "playerId": 8481186
-  },
-  {
-    "playerName": "Jimmy Vesey",
-    "playerId": 8476918
-  },
-  {
-    "playerName": "Miles Wood",
-    "playerId": 8477425
-  },
-  {
-    "playerName": "Samuel Girard",
-    "playerId": 8479398
-  },
-  {
-    "playerName": "Erik Johnson",
-    "playerId": 8473446
-  },
-  {
-    "playerName": "Ryan Lindgren",
-    "playerId": 8479324
-  },
-  {
-    "playerName": "Cale Makar",
-    "playerId": 8480069
-  },
-  {
-    "playerName": "Sam Malinski",
-    "playerId": 8484258
-  },
-  {
-    "playerName": "Josh Manson",
-    "playerId": 8476312
-  },
-  {
-    "playerName": "Keaton Middleton",
-    "playerId": 8479387
-  },
-  {
-    "playerName": "Devon Toews",
-    "playerId": 8478038
-  },
-  {
-    "playerName": "Mackenzie Blackwood",
-    "playerId": 8478406
-  },
-  {
-    "playerName": "Scott Wedgewood",
-    "playerId": 8475809
-  },
-  {
-    "playerName": "Zachary Aston-Reese",
-    "playerId": 8479944
-  },
-  {
-    "playerName": "Yegor Chinakhov",
-    "playerId": 8482475
-  },
-  {
-    "playerName": "Justin Danforth",
-    "playerId": 8479941
-  },
-  {
-    "playerName": "Adam Fantilli",
-    "playerId": 8484166
-  },
-  {
-    "playerName": "Christian Fischer",
-    "playerId": 8478432
-  },
-  {
-    "playerName": "Boone Jenner",
-    "playerId": 8476432
-  },
-  {
-    "playerName": "Kent Johnson",
-    "playerId": 8482660
-  },
-  {
-    "playerName": "Luke Kunin",
-    "playerId": 8479316
-  },
-  {
-    "playerName": "Sean Kuraly",
-    "playerId": 8476374
-  },
-  {
-    "playerName": "Kevin Labanc",
-    "playerId": 8478099
-  },
-  {
-    "playerName": "Kirill Marchenko",
-    "playerId": 8480893
-  },
-  {
-    "playerName": "Sean Monahan",
-    "playerId": 8477497
-  },
-  {
-    "playerName": "Mathieu Olivier",
-    "playerId": 8479671
-  },
-  {
-    "playerName": "Cole Sillinger",
-    "playerId": 8482705
-  },
-  {
-    "playerName": "James van Riemsdyk",
-    "playerId": 8474037
-  },
-  {
-    "playerName": "Dmitri Voronkov",
-    "playerId": 8481716
-  },
-  {
-    "playerName": "Jack Williams",
-    "playerId": 8485469
-  },
-  {
-    "playerName": "Jake Christiansen",
-    "playerId": 8481161
-  },
-  {
-    "playerName": "Dante Fabbro",
-    "playerId": 8479371
-  },
-  {
-    "playerName": "Erik Gudbranson",
-    "playerId": 8475790
-  },
-  {
-    "playerName": "Jordan Harris",
-    "playerId": 8480887
-  },
-  {
-    "playerName": "Jack Johnson",
-    "playerId": 8471677
-  },
-  {
-    "playerName": "Ivan Provorov",
-    "playerId": 8478500
-  },
-  {
-    "playerName": "Damon Severson",
-    "playerId": 8476923
-  },
-  {
-    "playerName": "Zach Werenski",
-    "playerId": 8478460
-  },
-  {
-    "playerName": "Elvis Merzlikins",
-    "playerId": 8478007
-  },
-  {
-    "playerName": "Daniil Tarasov",
-    "playerId": 8480193
-  },
-  {
-    "playerName": "Jamie Benn",
-    "playerId": 8473994
-  },
-  {
-    "playerName": "Colin Blackwell",
-    "playerId": 8476278
-  },
-  {
-    "playerName": "Mavrik Bourque",
-    "playerId": 8482145
-  },
-  {
-    "playerName": "Oskar Bäck",
-    "playerId": 8480840
-  },
-  {
-    "playerName": "Evgenii Dadonov",
-    "playerId": 8474149
-  },
-  {
-    "playerName": "Matt Duchene",
-    "playerId": 8475168
-  },
-  {
-    "playerName": "Mikael Granlund",
-    "playerId": 8475798
-  },
-  {
-    "playerName": "Roope Hintz",
-    "playerId": 8478449
-  },
-  {
-    "playerName": "Wyatt Johnston",
-    "playerId": 8482740
-  },
-  {
-    "playerName": "Mason Marchment",
-    "playerId": 8478975
-  },
-  {
-    "playerName": "Mikko Rantanen",
-    "playerId": 8478420
-  },
-  {
-    "playerName": "Jason Robertson",
-    "playerId": 8480027
-  },
-  {
-    "playerName": "Tyler Seguin",
-    "playerId": 8475794
-  },
-  {
-    "playerName": "Sam Steel",
-    "playerId": 8479351
-  },
-  {
-    "playerName": "Lian Bichsel",
-    "playerId": 8483425
-  },
-  {
-    "playerName": "Cody Ceci",
-    "playerId": 8476879
-  },
-  {
-    "playerName": "Mathew Dumba",
-    "playerId": 8476856
-  },
-  {
-    "playerName": "Thomas Harley",
-    "playerId": 8481581
-  },
-  {
-    "playerName": "Miro Heiskanen",
-    "playerId": 8480036
-  },
-  {
-    "playerName": "Esa Lindell",
-    "playerId": 8476902
-  },
-  {
-    "playerName": "Nils Lundkvist",
-    "playerId": 8480878
-  },
-  {
-    "playerName": "Ilya Lyubushkin",
-    "playerId": 8480950
-  },
-  {
-    "playerName": "Alexander Petrovic",
-    "playerId": 8475755
-  },
-  {
-    "playerName": "Brendan Smith",
-    "playerId": 8474090
-  },
-  {
-    "playerName": "Casey DeSmith",
-    "playerId": 8479193
-  },
-  {
-    "playerName": "Jake Oettinger",
-    "playerId": 8479979
-  },
-  {
-    "playerName": "Jonatan Berggren",
-    "playerId": 8481013
-  },
-  {
-    "playerName": "J.T. Compher",
-    "playerId": 8477456
-  },
-  {
-    "playerName": "Andrew Copp",
-    "playerId": 8477429
-  },
-  {
-    "playerName": "Alex DeBrincat",
-    "playerId": 8479337
-  },
-  {
-    "playerName": "Patrick Kane",
-    "playerId": 8474141
-  },
-  {
-    "playerName": "Marco Kasper",
-    "playerId": 8483464
-  },
-  {
-    "playerName": "Dylan Larkin",
-    "playerId": 8477946
-  },
-  {
-    "playerName": "Carter Mazur",
-    "playerId": 8482802
-  },
-  {
-    "playerName": "Tyler Motte",
-    "playerId": 8477353
-  },
-  {
-    "playerName": "Michael Rasmussen",
-    "playerId": 8479992
-  },
-  {
-    "playerName": "Lucas Raymond",
-    "playerId": 8482078
-  },
-  {
-    "playerName": "Craig Smith",
-    "playerId": 8475225
-  },
-  {
-    "playerName": "Vladimir Tarasenko",
-    "playerId": 8475765
-  },
-  {
-    "playerName": "Ben Chiarot",
-    "playerId": 8475279
-  },
-  {
-    "playerName": "Simon Edvinsson",
-    "playerId": 8482762
-  },
-  {
-    "playerName": "Erik Gustafsson",
-    "playerId": 8476979
-  },
-  {
-    "playerName": "Justin Holl",
-    "playerId": 8475718
-  },
-  {
-    "playerName": "Albert Johansson",
-    "playerId": 8481607
-  },
-  {
-    "playerName": "William Lagesson",
-    "playerId": 8478021
-  },
-  {
-    "playerName": "Jeff Petry",
-    "playerId": 8473507
-  },
-  {
-    "playerName": "Moritz Seider",
-    "playerId": 8481542
-  },
-  {
-    "playerName": "Alex Lyon",
-    "playerId": 8479312
-  },
-  {
-    "playerName": "Petr Mrazek",
-    "playerId": 8475852
-  },
-  {
-    "playerName": "Cam Talbot",
-    "playerId": 8475660
-  },
-  {
-    "playerName": "Viktor Arvidsson",
-    "playerId": 8478042
-  },
-  {
-    "playerName": "Connor Brown",
-    "playerId": 8477015
-  },
-  {
-    "playerName": "Leon Draisaitl",
-    "playerId": 8477934
-  },
-  {
-    "playerName": "Trent Frederic",
-    "playerId": 8479365
-  },
-  {
-    "playerName": "Adam Henrique",
-    "playerId": 8474641
-  },
-  {
-    "playerName": "Zach Hyman",
-    "playerId": 8475786
-  },
-  {
-    "playerName": "Mattias Janmark",
-    "playerId": 8477406
-  },
-  {
-    "playerName": "Max Jones",
-    "playerId": 8479368
-  },
-  {
-    "playerName": "Evander Kane",
-    "playerId": 8475169
-  },
-  {
-    "playerName": "Kasperi Kapanen",
-    "playerId": 8477953
-  },
-  {
-    "playerName": "Connor McDavid",
-    "playerId": 8478402
-  },
-  {
-    "playerName": "Ryan Nugent-Hopkins",
-    "playerId": 8476454
-  },
-  {
-    "playerName": "Corey Perry",
-    "playerId": 8470621
-  },
-  {
-    "playerName": "Vasily Podkolzin",
-    "playerId": 8481617
-  },
-  {
-    "playerName": "Derek Ryan",
-    "playerId": 8478585
-  },
-  {
-    "playerName": "Jeff Skinner",
-    "playerId": 8475784
-  },
-  {
-    "playerName": "Evan Bouchard",
-    "playerId": 8480803
-  },
-  {
-    "playerName": "Joshua Brown",
-    "playerId": 8477384
-  },
-  {
-    "playerName": "Cam Dineen",
-    "playerId": 8479341
-  },
-  {
-    "playerName": "Mattias Ekholm",
-    "playerId": 8475218
-  },
-  {
-    "playerName": "Ty Emberson",
-    "playerId": 8480834
-  },
-  {
-    "playerName": "John Klingberg",
-    "playerId": 8475906
-  },
-  {
-    "playerName": "Brett Kulak",
-    "playerId": 8476967
-  },
-  {
-    "playerName": "Darnell Nurse",
-    "playerId": 8477498
-  },
-  {
-    "playerName": "Troy Stecher",
-    "playerId": 8479442
-  },
-  {
-    "playerName": "Jake Walman",
-    "playerId": 8478013
-  },
-  {
-    "playerName": "Calvin Pickard",
-    "playerId": 8475717
-  },
-  {
-    "playerName": "Olivier Rodrigue",
-    "playerId": 8480885
-  },
-  {
-    "playerName": "Stuart Skinner",
-    "playerId": 8479973
-  },
-  {
-    "playerName": "Aleksander Barkov",
-    "playerId": 8477493
-  },
-  {
-    "playerName": "Sam Bennett",
-    "playerId": 8477935
-  },
-  {
-    "playerName": "Jesper Boqvist",
-    "playerId": 8480003
-  },
-  {
-    "playerName": "Jonah Gadjovich",
-    "playerId": 8479981
-  },
-  {
-    "playerName": "A.J. Greer",
-    "playerId": 8478421
-  },
-  {
-    "playerName": "Anton Lundell",
-    "playerId": 8482113
-  },
-  {
-    "playerName": "Eetu Luostarinen",
-    "playerId": 8480185
-  },
-  {
-    "playerName": "Brad Marchand",
-    "playerId": 8473419
-  },
-  {
-    "playerName": "Tomas Nosek",
-    "playerId": 8477931
-  },
-  {
-    "playerName": "Jesse Puljujarvi",
-    "playerId": 8479344
-  },
-  {
-    "playerName": "Sam Reinhart",
-    "playerId": 8477933
-  },
-  {
-    "playerName": "Evan Rodrigues",
-    "playerId": 8478542
-  },
-  {
-    "playerName": "Mackie Samoskevich",
-    "playerId": 8482713
-  },
-  {
-    "playerName": "Nico Sturm",
-    "playerId": 8481477
-  },
-  {
-    "playerName": "Matthew Tkachuk",
-    "playerId": 8479314
-  },
-  {
-    "playerName": "Carter Verhaeghe",
-    "playerId": 8477409
-  },
-  {
-    "playerName": "Uvis Balinskis",
-    "playerId": 8484304
-  },
-  {
-    "playerName": "Gustav Forsling",
-    "playerId": 8478055
-  },
-  {
-    "playerName": "Seth Jones",
-    "playerId": 8477495
-  },
-  {
-    "playerName": "Dmitry Kulikov",
-    "playerId": 8475179
-  },
-  {
-    "playerName": "Jaycob Megna",
-    "playerId": 8477034
-  },
-  {
-    "playerName": "Niko Mikkola",
-    "playerId": 8478859
-  },
-  {
-    "playerName": "Nate Schmidt",
-    "playerId": 8477220
-  },
-  {
-    "playerName": "Sergei Bobrovsky",
-    "playerId": 8475683
-  },
-  {
-    "playerName": "Vitek Vanecek",
-    "playerId": 8477970
-  },
-  {
-    "playerName": "Quinton Byfield",
-    "playerId": 8482124
-  },
-  {
-    "playerName": "Phillip Danault",
-    "playerId": 8476479
-  },
-  {
-    "playerName": "Kevin Fiala",
-    "playerId": 8477942
-  },
-  {
-    "playerName": "Warren Foegele",
-    "playerId": 8477998
-  },
-  {
-    "playerName": "Samuel Helenius",
-    "playerId": 8482726
-  },
-  {
-    "playerName": "Tanner Jeannot",
-    "playerId": 8479661
-  },
-  {
-    "playerName": "Adrian Kempe",
-    "playerId": 8477960
-  },
-  {
-    "playerName": "Anze Kopitar",
-    "playerId": 8471685
-  },
-  {
-    "playerName": "Andrei Kuzmenko",
-    "playerId": 8483808
-  },
-  {
-    "playerName": "Alex Laferriere",
-    "playerId": 8482155
-  },
-  {
-    "playerName": "Trevor Lewis",
-    "playerId": 8473453
-  },
-  {
-    "playerName": "Jeff Malott",
-    "playerId": 8482408
-  },
-  {
-    "playerName": "Trevor Moore",
-    "playerId": 8479675
-  },
-  {
-    "playerName": "Akil Thomas",
-    "playerId": 8480851
-  },
-  {
-    "playerName": "Alex Turcotte",
-    "playerId": 8481532
-  },
-  {
-    "playerName": "Mikey Anderson",
-    "playerId": 8479998
-  },
-  {
-    "playerName": "Kyle Burroughs",
-    "playerId": 8477335
-  },
-  {
-    "playerName": "Brandt Clarke",
-    "playerId": 8482730
-  },
-  {
-    "playerName": "Drew Doughty",
-    "playerId": 8474563
-  },
-  {
-    "playerName": "Joel Edmundson",
-    "playerId": 8476441
-  },
-  {
-    "playerName": "Vladislav Gavrikov",
-    "playerId": 8478882
+    "playerName": "Jacob Middleton",
+    "playerId": 8478136
   },
   {
     "playerName": "Jacob Moverare",
     "playerId": 8479421
   },
   {
-    "playerName": "Jordan Spence",
-    "playerId": 8481606
+    "playerName": "Jacob Quillan",
+    "playerId": 8484901
   },
   {
-    "playerName": "Darcy Kuemper",
-    "playerId": 8475311
+    "playerName": "Jacob Trouba",
+    "playerId": 8476885
   },
   {
-    "playerName": "David Rittich",
-    "playerId": 8479496
+    "playerName": "Jaden Schwartz",
+    "playerId": 8475768
   },
   {
-    "playerName": "Matt Boldy",
-    "playerId": 8481557
+    "playerName": "Jake Allen",
+    "playerId": 8474596
   },
   {
-    "playerName": "Travis Boyd",
-    "playerId": 8476329
+    "playerName": "Jake Bean",
+    "playerId": 8479402
   },
   {
-    "playerName": "Justin Brazeau",
-    "playerId": 8479638
+    "playerName": "Jake Christiansen",
+    "playerId": 8481161
   },
   {
-    "playerName": "Joel Eriksson Ek",
-    "playerId": 8478493
-  },
-  {
-    "playerName": "Marcus Foligno",
-    "playerId": 8475220
-  },
-  {
-    "playerName": "Frederick Gaudreau",
-    "playerId": 8477919
-  },
-  {
-    "playerName": "Brendan Gaunce",
-    "playerId": 8476867
-  },
-  {
-    "playerName": "Hunter Haight",
-    "playerId": 8483452
-  },
-  {
-    "playerName": "Ryan Hartman",
-    "playerId": 8477451
-  },
-  {
-    "playerName": "Vinnie Hinostroza",
-    "playerId": 8476994
-  },
-  {
-    "playerName": "Marcus Johansson",
-    "playerId": 8475149
-  },
-  {
-    "playerName": "Ben Jones",
-    "playerId": 8480259
-  },
-  {
-    "playerName": "Kirill Kaprizov",
-    "playerId": 8478864
-  },
-  {
-    "playerName": "Gustav Nyquist",
-    "playerId": 8474679
-  },
-  {
-    "playerName": "Liam Ohgren",
-    "playerId": 8483499
-  },
-  {
-    "playerName": "Marco Rossi",
-    "playerId": 8482079
-  },
-  {
-    "playerName": "Devin Shore",
-    "playerId": 8476913
-  },
-  {
-    "playerName": "Yakov Trenin",
-    "playerId": 8478508
-  },
-  {
-    "playerName": "Mats Zuccarello",
-    "playerId": 8475692
-  },
-  {
-    "playerName": "Zach Bogosian",
-    "playerId": 8474567
-  },
-  {
-    "playerName": "Jonas Brodin",
-    "playerId": 8476463
-  },
-  {
-    "playerName": "Zeev Buium",
-    "playerId": 8484798
-  },
-  {
-    "playerName": "Declan Chisholm",
-    "playerId": 8480990
-  },
-  {
-    "playerName": "Cameron Crotty",
-    "playerId": 8480075
-  },
-  {
-    "playerName": "Brock Faber",
-    "playerId": 8482122
-  },
-  {
-    "playerName": "Carson Lambos",
-    "playerId": 8482781
-  },
-  {
-    "playerName": "Jon Merrill",
-    "playerId": 8475750
-  },
-  {
-    "playerName": "Jake Middleton",
-    "playerId": 8478136
-  },
-  {
-    "playerName": "Jared Spurgeon",
-    "playerId": 8474716
-  },
-  {
-    "playerName": "Marc-Andre Fleury",
-    "playerId": 8470594
-  },
-  {
-    "playerName": "Filip Gustavsson",
-    "playerId": 8479406
-  },
-  {
-    "playerName": "Jesper Wallstedt",
-    "playerId": 8482661
-  },
-  {
-    "playerName": "Josh Anderson",
-    "playerId": 8476981
-  },
-  {
-    "playerName": "Joel Armia",
-    "playerId": 8476469
-  },
-  {
-    "playerName": "Cole Caufield",
-    "playerId": 8481540
-  },
-  {
-    "playerName": "Kirby Dach",
-    "playerId": 8481523
-  },
-  {
-    "playerName": "Ivan Demidov",
-    "playerId": 8484984
-  },
-  {
-    "playerName": "Christian Dvorak",
-    "playerId": 8477989
+    "playerName": "Jake DeBrusk",
+    "playerId": 8478498
   },
   {
     "playerName": "Jake Evans",
     "playerId": 8478133
   },
   {
-    "playerName": "Brendan Gallagher",
-    "playerId": 8475848
+    "playerName": "Jake Guentzel",
+    "playerId": 8477404
   },
   {
-    "playerName": "Emil Heineman",
-    "playerId": 8482476
+    "playerName": "Jake McCabe",
+    "playerId": 8476931
   },
   {
-    "playerName": "Oliver Kapanen",
-    "playerId": 8482775
+    "playerName": "Jake Neighbours",
+    "playerId": 8482089
   },
   {
-    "playerName": "Patrik Laine",
-    "playerId": 8479339
+    "playerName": "Jake Oettinger",
+    "playerId": 8479979
   },
   {
-    "playerName": "Alex Newhook",
-    "playerId": 8481618
+    "playerName": "Jake Sanderson",
+    "playerId": 8482105
   },
   {
-    "playerName": "Michael Pezzetta",
-    "playerId": 8479543
+    "playerName": "Jake Walman",
+    "playerId": 8478013
   },
   {
-    "playerName": "Juraj Slafkovský",
-    "playerId": 8483515
+    "playerName": "Jakob Chychrun",
+    "playerId": 8479345
   },
   {
-    "playerName": "Nick Suzuki",
-    "playerId": 8480018
-  },
-  {
-    "playerName": "Alexandre Carrier",
-    "playerId": 8478851
-  },
-  {
-    "playerName": "Kaiden Guhle",
-    "playerId": 8482087
-  },
-  {
-    "playerName": "Lane Hutson",
-    "playerId": 8483457
-  },
-  {
-    "playerName": "Mike Matheson",
-    "playerId": 8476875
-  },
-  {
-    "playerName": "David Savard",
-    "playerId": 8475233
-  },
-  {
-    "playerName": "Jayden Struble",
-    "playerId": 8481593
-  },
-  {
-    "playerName": "Arber Xhekaj",
-    "playerId": 8482964
+    "playerName": "Jakob Pelletier",
+    "playerId": 8481592
   },
   {
     "playerName": "Jakub Dobes",
     "playerId": 8482487
   },
   {
-    "playerName": "Sam Montembeault",
-    "playerId": 8478470
-  },
-  {
-    "playerName": "Michael Bunting",
-    "playerId": 8478047
-  },
-  {
-    "playerName": "Luke Evangelista",
-    "playerId": 8482146
-  },
-  {
-    "playerName": "Filip Forsberg",
-    "playerId": 8476887
-  },
-  {
-    "playerName": "Zachary L'Heureux",
-    "playerId": 8482742
-  },
-  {
-    "playerName": "Jonathan Marchessault",
-    "playerId": 8476539
-  },
-  {
-    "playerName": "Michael McCarron",
-    "playerId": 8477446
-  },
-  {
-    "playerName": "Ryan O'Reilly",
-    "playerId": 8475158
-  },
-  {
-    "playerName": "Colton Sissons",
-    "playerId": 8476925
-  },
-  {
-    "playerName": "Cole Smith",
-    "playerId": 8482062
-  },
-  {
-    "playerName": "Steven Stamkos",
-    "playerId": 8474564
+    "playerName": "Jakub Lauko",
+    "playerId": 8480880
   },
   {
     "playerName": "Jakub Vrana",
     "playerId": 8477944
   },
   {
-    "playerName": "Matthew Wood",
-    "playerId": 8484241
+    "playerName": "Jalen Chatfield",
+    "playerId": 8478970
   },
   {
-    "playerName": "Justin Barron",
-    "playerId": 8482111
+    "playerName": "James Hagens",
+    "playerId": 8485395
   },
   {
-    "playerName": "Nick Blankenburg",
-    "playerId": 8483565
+    "playerName": "James Reimer",
+    "playerId": 8473503
   },
   {
-    "playerName": "Andreas Englund",
-    "playerId": 8477971
+    "playerName": "James van Riemsdyk",
+    "playerId": 8474037
   },
   {
-    "playerName": "Roman Josi",
-    "playerId": 8474600
+    "playerName": "Jamie Benn",
+    "playerId": 8473994
+  },
+  {
+    "playerName": "Jamie Drysdale",
+    "playerId": 8482142
+  },
+  {
+    "playerName": "Jamie Oleksiak",
+    "playerId": 8476467
+  },
+  {
+    "playerName": "Jan Rutta",
+    "playerId": 8480172
+  },
+  {
+    "playerName": "Jani Hakanpää",
+    "playerId": 8475825
+  },
+  {
+    "playerName": "Jansen Harkins",
+    "playerId": 8478424
+  },
+  {
+    "playerName": "Jared McCann",
+    "playerId": 8477955
+  },
+  {
+    "playerName": "Jared Spurgeon",
+    "playerId": 8474716
+  },
+  {
+    "playerName": "Jaret Anderson-Dolan",
+    "playerId": 8479994
+  },
+  {
+    "playerName": "Jaroslav Chmelar",
+    "playerId": 8482877
+  },
+  {
+    "playerName": "Jason Dickinson",
+    "playerId": 8477450
+  },
+  {
+    "playerName": "Jason Robertson",
+    "playerId": 8480027
+  },
+  {
+    "playerName": "Jason Zucker",
+    "playerId": 8475722
+  },
+  {
+    "playerName": "Jaycob Megna",
+    "playerId": 8477034
+  },
+  {
+    "playerName": "Jayden Struble",
+    "playerId": 8481593
+  },
+  {
+    "playerName": "Jean-Gabriel Pageau",
+    "playerId": 8476419
+  },
+  {
+    "playerName": "Jeff Malott",
+    "playerId": 8482408
+  },
+  {
+    "playerName": "Jeff Petry",
+    "playerId": 8473507
+  },
+  {
+    "playerName": "Jeff Skinner",
+    "playerId": 8475784
+  },
+  {
+    "playerName": "Jeff Viel",
+    "playerId": 8479705
   },
   {
     "playerName": "Jeremy Lauzon",
     "playerId": 8478468
   },
   {
+    "playerName": "Jeremy Swayman",
+    "playerId": 8480280
+  },
+  {
+    "playerName": "Jesper Boqvist",
+    "playerId": 8480003
+  },
+  {
+    "playerName": "Jesper Bratt",
+    "playerId": 8479407
+  },
+  {
+    "playerName": "Jesper Wallstedt",
+    "playerId": 8482661
+  },
+  {
+    "playerName": "Jesperi Kotkaniemi",
+    "playerId": 8480829
+  },
+  {
+    "playerName": "Jesse Puljujarvi",
+    "playerId": 8479344
+  },
+  {
+    "playerName": "Jimmy Snuggerud",
+    "playerId": 8483516
+  },
+  {
+    "playerName": "Jimmy Vesey",
+    "playerId": 8476918
+  },
+  {
+    "playerName": "Jiri Kulich",
+    "playerId": 8483468
+  },
+  {
+    "playerName": "JJ Peterka",
+    "playerId": 8482175
+  },
+  {
+    "playerName": "Joe Veleno",
+    "playerId": 8480813
+  },
+  {
+    "playerName": "Joel Armia",
+    "playerId": 8476469
+  },
+  {
+    "playerName": "Joel Edmundson",
+    "playerId": 8476441
+  },
+  {
+    "playerName": "Joel Eriksson Ek",
+    "playerId": 8478493
+  },
+  {
+    "playerName": "Joel Farabee",
+    "playerId": 8480797
+  },
+  {
+    "playerName": "Joel Hanley",
+    "playerId": 8477810
+  },
+  {
+    "playerName": "Joel Hofer",
+    "playerId": 8480981
+  },
+  {
+    "playerName": "Joel Kiviranta",
+    "playerId": 8481641
+  },
+  {
+    "playerName": "Joey Daccord",
+    "playerId": 8478916
+  },
+  {
+    "playerName": "John Beecher",
+    "playerId": 8481556
+  },
+  {
+    "playerName": "John Carlson",
+    "playerId": 8474590
+  },
+  {
+    "playerName": "John Gibson",
+    "playerId": 8476434
+  },
+  {
+    "playerName": "John Klingberg",
+    "playerId": 8475906
+  },
+  {
+    "playerName": "John Tavares",
+    "playerId": 8475166
+  },
+  {
+    "playerName": "Johnathan Kovacevic",
+    "playerId": 8480192
+  },
+  {
+    "playerName": "Jon Merrill",
+    "playerId": 8475750
+  },
+  {
+    "playerName": "Jonah Gadjovich",
+    "playerId": 8479981
+  },
+  {
+    "playerName": "Jonas Brodin",
+    "playerId": 8476463
+  },
+  {
+    "playerName": "Jonas Johansson",
+    "playerId": 8477992
+  },
+  {
+    "playerName": "Jonas Rondbjerg",
+    "playerId": 8480007
+  },
+  {
+    "playerName": "Jonas Siegenthaler",
+    "playerId": 8478399
+  },
+  {
+    "playerName": "Jonatan Berggren",
+    "playerId": 8481013
+  },
+  {
+    "playerName": "Jonathan Castagna",
+    "playerId": 8484154
+  },
+  {
+    "playerName": "Jonathan Drouin",
+    "playerId": 8477494
+  },
+  {
+    "playerName": "Jonathan Huberdeau",
+    "playerId": 8476456
+  },
+  {
+    "playerName": "Jonathan Lekkerimaki",
+    "playerId": 8483476
+  },
+  {
+    "playerName": "Jonathan Marchessault",
+    "playerId": 8476539
+  },
+  {
+    "playerName": "Jonathan Quick",
+    "playerId": 8471734
+  },
+  {
+    "playerName": "Jonny Brodzinski",
+    "playerId": 8477380
+  },
+  {
+    "playerName": "Joonas Korpisalo",
+    "playerId": 8476914
+  },
+  {
+    "playerName": "Jordan Binnington",
+    "playerId": 8476412
+  },
+  {
+    "playerName": "Jordan Eberle",
+    "playerId": 8474586
+  },
+  {
+    "playerName": "Jordan Greenway",
+    "playerId": 8478413
+  },
+  {
+    "playerName": "Jordan Harris",
+    "playerId": 8480887
+  },
+  {
+    "playerName": "Jordan Kyrou",
+    "playerId": 8479385
+  },
+  {
+    "playerName": "Jordan Martinook",
+    "playerId": 8476921
+  },
+  {
     "playerName": "Jordan Oesterle",
     "playerId": 8477851
   },
   {
-    "playerName": "Brady Skjei",
-    "playerId": 8476869
+    "playerName": "Jordan Spence",
+    "playerId": 8481606
   },
   {
-    "playerName": "Adam Wilsby",
-    "playerId": 8482482
+    "playerName": "Jordan Staal",
+    "playerId": 8473533
+  },
+  {
+    "playerName": "Joseph Woll",
+    "playerId": 8479361
+  },
+  {
+    "playerName": "Josh Anderson",
+    "playerId": 8476981
+  },
+  {
+    "playerName": "Josh Doan",
+    "playerId": 8482659
+  },
+  {
+    "playerName": "Josh Mahura",
+    "playerId": 8479372
+  },
+  {
+    "playerName": "Josh Manson",
+    "playerId": 8476312
+  },
+  {
+    "playerName": "Josh Morrissey",
+    "playerId": 8477504
+  },
+  {
+    "playerName": "Josh Norris",
+    "playerId": 8480064
+  },
+  {
+    "playerName": "Joshua Brown",
+    "playerId": 8477384
+  },
+  {
+    "playerName": "Judd Caulfield",
+    "playerId": 8481538
+  },
+  {
+    "playerName": "Juraj Slafkovský",
+    "playerId": 8483515
+  },
+  {
+    "playerName": "Justin Barron",
+    "playerId": 8482111
+  },
+  {
+    "playerName": "Justin Brazeau",
+    "playerId": 8479638
+  },
+  {
+    "playerName": "Justin Danforth",
+    "playerId": 8479941
+  },
+  {
+    "playerName": "Justin Dowling",
+    "playerId": 8475413
+  },
+  {
+    "playerName": "Justin Faulk",
+    "playerId": 8475753
+  },
+  {
+    "playerName": "Justin Holl",
+    "playerId": 8475718
+  },
+  {
+    "playerName": "Justin Hryckowian",
+    "playerId": 8484829
+  },
+  {
+    "playerName": "Justin Kirkland",
+    "playerId": 8477993
+  },
+  {
+    "playerName": "Justin Sourdif",
+    "playerId": 8482088
   },
   {
     "playerName": "Justus Annunen",
@@ -1592,1575 +1932,1819 @@
     "playerId": 8477424
   },
   {
-    "playerName": "Nathan Bastian",
-    "playerId": 8479414
-  },
-  {
-    "playerName": "Jesper Bratt",
-    "playerId": 8479407
-  },
-  {
-    "playerName": "Paul Cotter",
-    "playerId": 8481032
-  },
-  {
-    "playerName": "Justin Dowling",
-    "playerId": 8475413
-  },
-  {
-    "playerName": "Nolan Foote",
-    "playerId": 8481518
-  },
-  {
-    "playerName": "Cody Glass",
-    "playerId": 8479996
-  },
-  {
-    "playerName": "Brian Halonen",
-    "playerId": 8483531
-  },
-  {
-    "playerName": "Mike Hardman",
-    "playerId": 8482635
-  },
-  {
-    "playerName": "Erik Haula",
-    "playerId": 8475287
-  },
-  {
-    "playerName": "Nico Hischier",
-    "playerId": 8480002
-  },
-  {
-    "playerName": "Jack Hughes",
-    "playerId": 8481559
-  },
-  {
-    "playerName": "Curtis Lazar",
-    "playerId": 8477508
-  },
-  {
-    "playerName": "Nathan Légaré",
-    "playerId": 8481594
-  },
-  {
-    "playerName": "Kurtis MacDermid",
-    "playerId": 8477073
-  },
-  {
-    "playerName": "Marc McLaughlin",
-    "playerId": 8483397
-  },
-  {
-    "playerName": "Timo Meier",
-    "playerId": 8478414
-  },
-  {
-    "playerName": "Dawson Mercer",
-    "playerId": 8482110
-  },
-  {
-    "playerName": "Stefan Noesen",
-    "playerId": 8476474
-  },
-  {
-    "playerName": "Ondrej Palat",
-    "playerId": 8476292
-  },
-  {
-    "playerName": "Daniel Sprong",
-    "playerId": 8478466
-  },
-  {
-    "playerName": "Tomas Tatar",
-    "playerId": 8475193
-  },
-  {
-    "playerName": "Seamus Casey",
-    "playerId": 8483429
-  },
-  {
-    "playerName": "Dennis Cholowski",
-    "playerId": 8479395
-  },
-  {
-    "playerName": "Brenden Dillon",
-    "playerId": 8475455
-  },
-  {
-    "playerName": "Brian Dumoulin",
-    "playerId": 8475208
-  },
-  {
-    "playerName": "Dougie Hamilton",
-    "playerId": 8476462
-  },
-  {
-    "playerName": "Luke Hughes",
-    "playerId": 8482684
-  },
-  {
-    "playerName": "Johnathan Kovacevic",
-    "playerId": 8480192
-  },
-  {
-    "playerName": "Simon Nemec",
-    "playerId": 8483495
-  },
-  {
-    "playerName": "Brett Pesce",
-    "playerId": 8477488
-  },
-  {
-    "playerName": "Jonas Siegenthaler",
-    "playerId": 8478399
-  },
-  {
-    "playerName": "Topias Vilen",
-    "playerId": 8482873
-  },
-  {
-    "playerName": "Colton White",
-    "playerId": 8478841
-  },
-  {
-    "playerName": "Jake Allen",
-    "playerId": 8474596
-  },
-  {
-    "playerName": "Nico Daws",
-    "playerId": 8482076
-  },
-  {
-    "playerName": "Jacob Markstrom",
-    "playerId": 8474593
-  },
-  {
-    "playerName": "Isaac Poulter",
-    "playerId": 8483659
-  },
-  {
-    "playerName": "Mathew Barzal",
-    "playerId": 8478445
-  },
-  {
-    "playerName": "Casey Cizikas",
-    "playerId": 8475231
-  },
-  {
-    "playerName": "Anthony Duclair",
-    "playerId": 8477407
-  },
-  {
-    "playerName": "Pierre Engvall",
-    "playerId": 8478115
-  },
-  {
-    "playerName": "Hudson Fasching",
-    "playerId": 8477392
-  },
-  {
-    "playerName": "Marc Gatcomb",
-    "playerId": 8483553
-  },
-  {
-    "playerName": "Simon Holmstrom",
-    "playerId": 8481601
-  },
-  {
-    "playerName": "Bo Horvat",
-    "playerId": 8477500
-  },
-  {
-    "playerName": "Anders Lee",
-    "playerId": 8475314
-  },
-  {
-    "playerName": "Kyle MacLean",
-    "playerId": 8481237
-  },
-  {
-    "playerName": "Matt Martin",
-    "playerId": 8474709
-  },
-  {
-    "playerName": "Jean-Gabriel Pageau",
-    "playerId": 8476419
-  },
-  {
-    "playerName": "Kyle Palmieri",
-    "playerId": 8475151
-  },
-  {
-    "playerName": "Maxim Tsyplakov",
-    "playerId": 8484958
-  },
-  {
-    "playerName": "Adam Boqvist",
-    "playerId": 8480871
-  },
-  {
-    "playerName": "Tony DeAngelo",
-    "playerId": 8477950
-  },
-  {
-    "playerName": "Noah Dobson",
-    "playerId": 8480865
-  },
-  {
-    "playerName": "Scott Mayfield",
-    "playerId": 8476429
-  },
-  {
-    "playerName": "Adam Pelech",
-    "playerId": 8476917
-  },
-  {
-    "playerName": "Scott Perunovich",
-    "playerId": 8481059
-  },
-  {
-    "playerName": "Ryan Pulock",
-    "playerId": 8477506
-  },
-  {
-    "playerName": "Mike Reilly",
-    "playerId": 8476422
-  },
-  {
-    "playerName": "Alexander Romanov",
-    "playerId": 8481014
-  },
-  {
-    "playerName": "Marcus Hogberg",
-    "playerId": 8477405
-  },
-  {
-    "playerName": "Ilya Sorokin",
-    "playerId": 8478009
-  },
-  {
-    "playerName": "Semyon Varlamov",
-    "playerId": 8473575
-  },
-  {
-    "playerName": "Nicolas Aube-Kubel",
-    "playerId": 8477979
-  },
-  {
-    "playerName": "Brett Berard",
-    "playerId": 8482132
-  },
-  {
-    "playerName": "Jonny Brodzinski",
-    "playerId": 8477380
-  },
-  {
-    "playerName": "Sam Carrick",
-    "playerId": 8475842
-  },
-  {
-    "playerName": "Will Cuylle",
-    "playerId": 8482157
-  },
-  {
-    "playerName": "Adam Edstrom",
-    "playerId": 8481726
-  },
-  {
-    "playerName": "Arthur Kaliyev",
-    "playerId": 8481560
-  },
-  {
-    "playerName": "Chris Kreider",
-    "playerId": 8475184
-  },
-  {
-    "playerName": "Alexis Lafrenière",
-    "playerId": 8482109
-  },
-  {
-    "playerName": "J.T. Miller",
-    "playerId": 8476468
-  },
-  {
-    "playerName": "Brennan Othmann",
-    "playerId": 8482747
-  },
-  {
-    "playerName": "Artemi Panarin",
-    "playerId": 8478550
-  },
-  {
     "playerName": "Juuso Parssinen",
     "playerId": 8481704
   },
   {
-    "playerName": "Gabe Perreault",
-    "playerId": 8484210
-  },
-  {
-    "playerName": "Matt Rempe",
-    "playerId": 8482460
-  },
-  {
-    "playerName": "Vincent Trocheck",
-    "playerId": 8476389
-  },
-  {
-    "playerName": "Mika Zibanejad",
-    "playerId": 8476459
-  },
-  {
-    "playerName": "Will Borgen",
-    "playerId": 8478840
-  },
-  {
-    "playerName": "Calvin de Haan",
-    "playerId": 8475177
-  },
-  {
-    "playerName": "Adam Fox",
-    "playerId": 8479323
-  },
-  {
-    "playerName": "Zac Jones",
-    "playerId": 8481708
+    "playerName": "Juuso Valimaki",
+    "playerId": 8479976
   },
   {
     "playerName": "K'Andre Miller",
     "playerId": 8480817
   },
   {
-    "playerName": "Braden Schneider",
-    "playerId": 8482073
-  },
-  {
-    "playerName": "Carson Soucy",
-    "playerId": 8477369
-  },
-  {
-    "playerName": "Urho Vaakanainen",
-    "playerId": 8480001
-  },
-  {
-    "playerName": "Jonathan Quick",
-    "playerId": 8471734
-  },
-  {
-    "playerName": "Igor Shesterkin",
-    "playerId": 8478048
-  },
-  {
-    "playerName": "Michael Amadio",
-    "playerId": 8478020
-  },
-  {
-    "playerName": "Drake Batherson",
-    "playerId": 8480208
-  },
-  {
-    "playerName": "Nick Cousins",
-    "playerId": 8476393
-  },
-  {
-    "playerName": "Dylan Cozens",
-    "playerId": 8481528
-  },
-  {
-    "playerName": "Adam Gaudette",
-    "playerId": 8478874
-  },
-  {
-    "playerName": "Claude Giroux",
-    "playerId": 8473512
-  },
-  {
-    "playerName": "Ridly Greig",
-    "playerId": 8482092
-  },
-  {
-    "playerName": "Matthew Highmore",
-    "playerId": 8478146
-  },
-  {
-    "playerName": "Hayden Hodgson",
-    "playerId": 8478173
-  },
-  {
-    "playerName": "David Perron",
-    "playerId": 8474102
-  },
-  {
-    "playerName": "Shane Pinto",
-    "playerId": 8481596
-  },
-  {
-    "playerName": "Tim Stützle",
-    "playerId": 8482116
-  },
-  {
-    "playerName": "Brady Tkachuk",
-    "playerId": 8480801
-  },
-  {
-    "playerName": "Fabian Zetterlund",
-    "playerId": 8480188
-  },
-  {
-    "playerName": "Thomas Chabot",
-    "playerId": 8478469
-  },
-  {
-    "playerName": "Dennis Gilbert",
-    "playerId": 8478502
-  },
-  {
-    "playerName": "Travis Hamonic",
-    "playerId": 8474612
-  },
-  {
-    "playerName": "Nick Jensen",
-    "playerId": 8475324
-  },
-  {
-    "playerName": "Tyler Kleven",
-    "playerId": 8482095
-  },
-  {
-    "playerName": "Nikolas Matinpalo",
-    "playerId": 8484321
-  },
-  {
-    "playerName": "Jake Sanderson",
-    "playerId": 8482105
-  },
-  {
-    "playerName": "Artem Zub",
-    "playerId": 8482245
-  },
-  {
-    "playerName": "Anton Forsberg",
-    "playerId": 8476341
-  },
-  {
-    "playerName": "Linus Ullmark",
-    "playerId": 8476999
-  },
-  {
-    "playerName": "Bobby Brink",
-    "playerId": 8481553
-  },
-  {
-    "playerName": "Noah Cates",
-    "playerId": 8480220
-  },
-  {
-    "playerName": "Sean Couturier",
-    "playerId": 8476461
-  },
-  {
-    "playerName": "Nicolas Deslauriers",
-    "playerId": 8475235
-  },
-  {
-    "playerName": "Karsen Dorwart",
-    "playerId": 8485483
-  },
-  {
-    "playerName": "Tyson Foerster",
-    "playerId": 8482159
-  },
-  {
-    "playerName": "Garnet Hathaway",
-    "playerId": 8477903
-  },
-  {
-    "playerName": "Devin Kaplan",
-    "playerId": 8483461
-  },
-  {
-    "playerName": "Travis Konecny",
-    "playerId": 8478439
-  },
-  {
-    "playerName": "Matvei Michkov",
-    "playerId": 8484387
-  },
-  {
-    "playerName": "Jakob Pelletier",
-    "playerId": 8481592
-  },
-  {
-    "playerName": "Ryan Poehling",
-    "playerId": 8480068
-  },
-  {
-    "playerName": "Owen Tippett",
-    "playerId": 8480015
-  },
-  {
-    "playerName": "Jamie Drysdale",
-    "playerId": 8482142
-  },
-  {
-    "playerName": "Ryan Ellis",
-    "playerId": 8475176
-  },
-  {
-    "playerName": "Rasmus Ristolainen",
-    "playerId": 8477499
-  },
-  {
-    "playerName": "Travis Sanheim",
-    "playerId": 8477948
-  },
-  {
-    "playerName": "Nick Seeler",
-    "playerId": 8476372
-  },
-  {
-    "playerName": "Cam York",
-    "playerId": 8481546
-  },
-  {
-    "playerName": "Egor Zamula",
-    "playerId": 8481178
-  },
-  {
-    "playerName": "Samuel Ersson",
-    "playerId": 8481035
-  },
-  {
-    "playerName": "Ivan Fedotov",
-    "playerId": 8478905
-  },
-  {
-    "playerName": "Aleksei Kolosov",
-    "playerId": 8482783
-  },
-  {
-    "playerName": "Noel Acciari",
-    "playerId": 8478569
-  },
-  {
-    "playerName": "Sidney Crosby",
-    "playerId": 8471675
-  },
-  {
-    "playerName": "Connor Dewar",
-    "playerId": 8480980
-  },
-  {
-    "playerName": "Kevin Hayes",
-    "playerId": 8475763
-  },
-  {
-    "playerName": "Danton Heinen",
-    "playerId": 8478046
-  },
-  {
-    "playerName": "Bokondji Imama",
-    "playerId": 8478147
-  },
-  {
-    "playerName": "Blake Lizotte",
-    "playerId": 8481481
-  },
-  {
-    "playerName": "Evgeni Malkin",
-    "playerId": 8471215
-  },
-  {
-    "playerName": "Rutger McGroarty",
-    "playerId": 8483487
-  },
-  {
-    "playerName": "Matt Nieto",
-    "playerId": 8476442
-  },
-  {
-    "playerName": "Tommy Novak",
-    "playerId": 8478438
-  },
-  {
-    "playerName": "Rickard Rakell",
-    "playerId": 8476483
-  },
-  {
-    "playerName": "Bryan Rust",
-    "playerId": 8475810
-  },
-  {
-    "playerName": "Philip Tomasino",
-    "playerId": 8481577
-  },
-  {
-    "playerName": "Ryan Graves",
-    "playerId": 8477435
-  },
-  {
-    "playerName": "Matt Grzelcyk",
-    "playerId": 8476891
-  },
-  {
-    "playerName": "P.O Joseph",
-    "playerId": 8480058
-  },
-  {
-    "playerName": "Erik Karlsson",
-    "playerId": 8474578
-  },
-  {
-    "playerName": "Vladislav Kolyachonok",
-    "playerId": 8481609
-  },
-  {
-    "playerName": "Kris Letang",
-    "playerId": 8471724
-  },
-  {
-    "playerName": "Ryan Shea",
-    "playerId": 8478854
-  },
-  {
-    "playerName": "Conor Timmins",
-    "playerId": 8479982
-  },
-  {
-    "playerName": "Tristan Jarry",
-    "playerId": 8477465
-  },
-  {
-    "playerName": "Alex Nedeljkovic",
-    "playerId": 8477968
-  },
-  {
-    "playerName": "Thomas Bordeleau",
-    "playerId": 8482133
-  },
-  {
-    "playerName": "Macklin Celebrini",
-    "playerId": 8484801
-  },
-  {
-    "playerName": "Logan Couture",
-    "playerId": 8474053
-  },
-  {
-    "playerName": "Ty Dellandrea",
-    "playerId": 8480848
-  },
-  {
-    "playerName": "William Eklund",
-    "playerId": 8482667
-  },
-  {
-    "playerName": "Barclay Goodrow",
-    "playerId": 8476624
-  },
-  {
-    "playerName": "Noah Gregor",
-    "playerId": 8479393
-  },
-  {
-    "playerName": "Carl Grundstrom",
-    "playerId": 8479336
-  },
-  {
-    "playerName": "Klim Kostin",
-    "playerId": 8480011
-  },
-  {
-    "playerName": "Nikolai Kovalenko",
-    "playerId": 8481042
-  },
-  {
-    "playerName": "Cam Lund",
-    "playerId": 8483481
-  },
-  {
-    "playerName": "Will Smith",
-    "playerId": 8484227
-  },
-  {
-    "playerName": "Tyler Toffoli",
-    "playerId": 8475726
-  },
-  {
-    "playerName": "Alexander Wennberg",
-    "playerId": 8477505
-  },
-  {
-    "playerName": "Vincent Desharnais",
-    "playerId": 8479576
-  },
-  {
-    "playerName": "Mario Ferraro",
-    "playerId": 8479983
-  },
-  {
-    "playerName": "Timothy Liljegren",
-    "playerId": 8480043
-  },
-  {
-    "playerName": "Shakir Mukhamadullin",
-    "playerId": 8482166
-  },
-  {
-    "playerName": "Jan Rutta",
-    "playerId": 8480172
-  },
-  {
-    "playerName": "Henry Thrun",
-    "playerId": 8481567
-  },
-  {
-    "playerName": "Marc-Edouard Vlasic",
-    "playerId": 8471709
-  },
-  {
-    "playerName": "Alexandar Georgiev",
-    "playerId": 8480382
-  },
-  {
-    "playerName": "Georgi Romanov",
-    "playerId": 8484312
-  },
-  {
-    "playerName": "Matty Beniers",
-    "playerId": 8482665
-  },
-  {
-    "playerName": "Andre Burakovsky",
-    "playerId": 8477444
-  },
-  {
-    "playerName": "Jordan Eberle",
-    "playerId": 8474586
-  },
-  {
-    "playerName": "Michael Eyssimont",
-    "playerId": 8479591
-  },
-  {
     "playerName": "Kaapo Kakko",
     "playerId": 8481554
-  },
-  {
-    "playerName": "Tye Kartye",
-    "playerId": 8481789
-  },
-  {
-    "playerName": "Jared McCann",
-    "playerId": 8477955
-  },
-  {
-    "playerName": "Jaden Schwartz",
-    "playerId": 8475768
-  },
-  {
-    "playerName": "Chandler Stephenson",
-    "playerId": 8476905
-  },
-  {
-    "playerName": "Eeli Tolvanen",
-    "playerId": 8480009
-  },
-  {
-    "playerName": "Shane Wright",
-    "playerId": 8483524
-  },
-  {
-    "playerName": "Vince Dunn",
-    "playerId": 8478407
-  },
-  {
-    "playerName": "Ryker Evans",
-    "playerId": 8482858
-  },
-  {
-    "playerName": "Adam Larsson",
-    "playerId": 8476457
-  },
-  {
-    "playerName": "Joshua Mahura",
-    "playerId": 8479372
-  },
-  {
-    "playerName": "Brandon Montour",
-    "playerId": 8477986
-  },
-  {
-    "playerName": "Jamie Oleksiak",
-    "playerId": 8476467
-  },
-  {
-    "playerName": "Joey Daccord",
-    "playerId": 8478916
-  },
-  {
-    "playerName": "Philipp Grubauer",
-    "playerId": 8475831
-  },
-  {
-    "playerName": "Zack Bolduc",
-    "playerId": 8482737
-  },
-  {
-    "playerName": "Pavel Buchnevich",
-    "playerId": 8477402
-  },
-  {
-    "playerName": "Radek Faksa",
-    "playerId": 8476889
-  },
-  {
-    "playerName": "Dylan Holloway",
-    "playerId": 8482077
-  },
-  {
-    "playerName": "Mathieu Joseph",
-    "playerId": 8478472
-  },
-  {
-    "playerName": "Jordan Kyrou",
-    "playerId": 8479385
-  },
-  {
-    "playerName": "Jake Neighbours",
-    "playerId": 8482089
-  },
-  {
-    "playerName": "Brayden Schenn",
-    "playerId": 8475170
-  },
-  {
-    "playerName": "Jimmy Snuggerud",
-    "playerId": 8483516
-  },
-  {
-    "playerName": "Oskar Sundqvist",
-    "playerId": 8476897
-  },
-  {
-    "playerName": "Alexandre Texier",
-    "playerId": 8480074
-  },
-  {
-    "playerName": "Robert Thomas",
-    "playerId": 8480023
-  },
-  {
-    "playerName": "Alexey Toropchenko",
-    "playerId": 8480281
-  },
-  {
-    "playerName": "Nathan Walker",
-    "playerId": 8477573
-  },
-  {
-    "playerName": "Philip Broberg",
-    "playerId": 8481598
-  },
-  {
-    "playerName": "Justin Faulk",
-    "playerId": 8475753
-  },
-  {
-    "playerName": "Cam Fowler",
-    "playerId": 8475764
-  },
-  {
-    "playerName": "Matthew Kessel",
-    "playerId": 8482516
-  },
-  {
-    "playerName": "Nick Leddy",
-    "playerId": 8475181
-  },
-  {
-    "playerName": "Colton Parayko",
-    "playerId": 8476892
-  },
-  {
-    "playerName": "Ryan Suter",
-    "playerId": 8470600
-  },
-  {
-    "playerName": "Tyler Tucker",
-    "playerId": 8481006
-  },
-  {
-    "playerName": "Jordan Binnington",
-    "playerId": 8476412
-  },
-  {
-    "playerName": "Will Cranley",
-    "playerId": 8482205
-  },
-  {
-    "playerName": "Joel Hofer",
-    "playerId": 8480981
-  },
-  {
-    "playerName": "Cam Atkinson",
-    "playerId": 8474715
-  },
-  {
-    "playerName": "Oliver Bjorkstrand",
-    "playerId": 8477416
-  },
-  {
-    "playerName": "Mitchell Chaffee",
-    "playerId": 8482070
-  },
-  {
-    "playerName": "Anthony Cirelli",
-    "playerId": 8478519
-  },
-  {
-    "playerName": "Conor Geekie",
-    "playerId": 8483447
-  },
-  {
-    "playerName": "Zemgus Girgensons",
-    "playerId": 8476878
-  },
-  {
-    "playerName": "Luke Glendening",
-    "playerId": 8476822
-  },
-  {
-    "playerName": "Gage Goncalves",
-    "playerId": 8482201
-  },
-  {
-    "playerName": "Yanni Gourde",
-    "playerId": 8476826
-  },
-  {
-    "playerName": "Jake Guentzel",
-    "playerId": 8477404
-  },
-  {
-    "playerName": "Brandon Hagel",
-    "playerId": 8479542
-  },
-  {
-    "playerName": "Nikita Kucherov",
-    "playerId": 8476453
-  },
-  {
-    "playerName": "Nick Paul",
-    "playerId": 8477426
-  },
-  {
-    "playerName": "Brayden Point",
-    "playerId": 8478010
-  },
-  {
-    "playerName": "Erik Cernak",
-    "playerId": 8478416
-  },
-  {
-    "playerName": "Victor Hedman",
-    "playerId": 8475167
-  },
-  {
-    "playerName": "Emil Lilleberg",
-    "playerId": 8482929
-  },
-  {
-    "playerName": "Ryan McDonagh",
-    "playerId": 8474151
-  },
-  {
-    "playerName": "J.J. Moser",
-    "playerId": 8482655
-  },
-  {
-    "playerName": "Nick Perbix",
-    "playerId": 8480246
-  },
-  {
-    "playerName": "Darren Raddysh",
-    "playerId": 8478178
-  },
-  {
-    "playerName": "Jonas Johansson",
-    "playerId": 8477992
-  },
-  {
-    "playerName": "Andrei Vasilevskiy",
-    "playerId": 8476883
-  },
-  {
-    "playerName": "Max Domi",
-    "playerId": 8477503
-  },
-  {
-    "playerName": "Pontus Holmberg",
-    "playerId": 8480995
-  },
-  {
-    "playerName": "Calle Jarnkrok",
-    "playerId": 8475714
-  },
-  {
-    "playerName": "David Kampf",
-    "playerId": 8480144
-  },
-  {
-    "playerName": "Matthew Knies",
-    "playerId": 8482720
-  },
-  {
-    "playerName": "Scott Laughton",
-    "playerId": 8476872
-  },
-  {
-    "playerName": "Steven Lorentz",
-    "playerId": 8478904
-  },
-  {
-    "playerName": "Mitch Marner",
-    "playerId": 8478483
-  },
-  {
-    "playerName": "Auston Matthews",
-    "playerId": 8479318
-  },
-  {
-    "playerName": "Bobby McMann",
-    "playerId": 8482259
-  },
-  {
-    "playerName": "William Nylander",
-    "playerId": 8477939
-  },
-  {
-    "playerName": "Max Pacioretty",
-    "playerId": 8474157
-  },
-  {
-    "playerName": "Ryan Reaves",
-    "playerId": 8471817
-  },
-  {
-    "playerName": "Nicholas Robertson",
-    "playerId": 8481582
-  },
-  {
-    "playerName": "John Tavares",
-    "playerId": 8475166
-  },
-  {
-    "playerName": "Simon Benoit",
-    "playerId": 8481122
-  },
-  {
-    "playerName": "Brandon Carlo",
-    "playerId": 8478443
-  },
-  {
-    "playerName": "Oliver Ekman-Larsson",
-    "playerId": 8475171
-  },
-  {
-    "playerName": "Jani Hakanpää",
-    "playerId": 8475825
-  },
-  {
-    "playerName": "Jake McCabe",
-    "playerId": 8476931
-  },
-  {
-    "playerName": "Dakota Mermis",
-    "playerId": 8477541
-  },
-  {
-    "playerName": "Philippe Myers",
-    "playerId": 8479026
-  },
-  {
-    "playerName": "Morgan Rielly",
-    "playerId": 8476853
-  },
-  {
-    "playerName": "Chris Tanev",
-    "playerId": 8475690
-  },
-  {
-    "playerName": "Anthony Stolarz",
-    "playerId": 8476932
-  },
-  {
-    "playerName": "Joseph Woll",
-    "playerId": 8479361
-  },
-  {
-    "playerName": "Nils Aman",
-    "playerId": 8482496
-  },
-  {
-    "playerName": "Teddy Blueger",
-    "playerId": 8476927
-  },
-  {
-    "playerName": "Brock Boeser",
-    "playerId": 8478444
-  },
-  {
-    "playerName": "Filip Chytil",
-    "playerId": 8480078
-  },
-  {
-    "playerName": "Jake DeBrusk",
-    "playerId": 8478498
-  },
-  {
-    "playerName": "Conor Garland",
-    "playerId": 8478856
-  },
-  {
-    "playerName": "Nils Hoglander",
-    "playerId": 8481535
-  },
-  {
-    "playerName": "Dakota Joshua",
-    "playerId": 8478057
-  },
-  {
-    "playerName": "Drew O'Connor",
-    "playerId": 8482055
-  },
-  {
-    "playerName": "Elias Pettersson",
-    "playerId": 8483678
-  },
-  {
-    "playerName": "Kiefer Sherwood",
-    "playerId": 8480748
-  },
-  {
-    "playerName": "Pius Suter",
-    "playerId": 8480459
-  },
-  {
-    "playerName": "Derek Forbort",
-    "playerId": 8475762
-  },
-  {
-    "playerName": "Filip Hronek",
-    "playerId": 8479425
-  },
-  {
-    "playerName": "Quinn Hughes",
-    "playerId": 8480800
-  },
-  {
-    "playerName": "Noah Juulsen",
-    "playerId": 8478454
-  },
-  {
-    "playerName": "Tyler Myers",
-    "playerId": 8474574
-  },
-  {
-    "playerName": "Marcus Pettersson",
-    "playerId": 8477969
-  },
-  {
-    "playerName": "Thatcher Demko",
-    "playerId": 8477967
-  },
-  {
-    "playerName": "Kevin Lankinen",
-    "playerId": 8480947
-  },
-  {
-    "playerName": "Ivan Barbashev",
-    "playerId": 8477964
-  },
-  {
-    "playerName": "Callahan Burke",
-    "playerId": 8482250
-  },
-  {
-    "playerName": "Pavel Dorofeyev",
-    "playerId": 8481604
-  },
-  {
-    "playerName": "Jack Eichel",
-    "playerId": 8478403
-  },
-  {
-    "playerName": "Tomas Hertl",
-    "playerId": 8476881
-  },
-  {
-    "playerName": "Alexander Holtz",
-    "playerId": 8482125
-  },
-  {
-    "playerName": "Brett Howden",
-    "playerId": 8479353
-  },
-  {
-    "playerName": "William Karlsson",
-    "playerId": 8476448
-  },
-  {
-    "playerName": "Keegan Kolesar",
-    "playerId": 8478434
-  },
-  {
-    "playerName": "Tanner Laczynski",
-    "playerId": 8479550
-  },
-  {
-    "playerName": "Raphael Lavoie",
-    "playerId": 8481534
-  },
-  {
-    "playerName": "Victor Olofsson",
-    "playerId": 8478109
-  },
-  {
-    "playerName": "Tanner Pearson",
-    "playerId": 8476871
-  },
-  {
-    "playerName": "Jonas Rondbjerg",
-    "playerId": 8480007
-  },
-  {
-    "playerName": "Nicolas Roy",
-    "playerId": 8478462
-  },
-  {
-    "playerName": "Brandon Saad",
-    "playerId": 8476438
-  },
-  {
-    "playerName": "Matyas Sapovaliv",
-    "playerId": 8483511
-  },
-  {
-    "playerName": "Cole Schwindt",
-    "playerId": 8481655
-  },
-  {
-    "playerName": "Reilly Smith",
-    "playerId": 8475191
-  },
-  {
-    "playerName": "Mark Stone",
-    "playerId": 8475913
-  },
-  {
-    "playerName": "Robert Hagg",
-    "playerId": 8477462
-  },
-  {
-    "playerName": "Nicolas Hague",
-    "playerId": 8479980
-  },
-  {
-    "playerName": "Noah Hanifin",
-    "playerId": 8478396
-  },
-  {
-    "playerName": "Ben Hutton",
-    "playerId": 8477018
   },
   {
     "playerName": "Kaedan Korczak",
     "playerId": 8481527
   },
   {
-    "playerName": "Dysin Mayo",
-    "playerId": 8478062
+    "playerName": "Kaiden Guhle",
+    "playerId": 8482087
   },
   {
-    "playerName": "Brayden McNabb",
-    "playerId": 8475188
+    "playerName": "Kailer Yamamoto",
+    "playerId": 8479977
   },
   {
-    "playerName": "Alex Pietrangelo",
-    "playerId": 8474565
+    "playerName": "Karsen Dorwart",
+    "playerId": 8485483
   },
   {
-    "playerName": "Shea Theodore",
-    "playerId": 8477447
+    "playerName": "Kasperi Kapanen",
+    "playerId": 8477953
   },
   {
-    "playerName": "Zach Whitecloud",
-    "playerId": 8480727
+    "playerName": "Keaton Middleton",
+    "playerId": 8479387
   },
   {
-    "playerName": "Adin Hill",
-    "playerId": 8478499
+    "playerName": "Keegan Kolesar",
+    "playerId": 8478434
   },
   {
-    "playerName": "Carl Lindbom",
-    "playerId": 8482761
+    "playerName": "Kent Johnson",
+    "playerId": 8482660
   },
   {
-    "playerName": "Ilya Samsonov",
-    "playerId": 8478492
+    "playerName": "Kevin Bahl",
+    "playerId": 8480860
   },
   {
-    "playerName": "Akira Schmid",
-    "playerId": 8481033
+    "playerName": "Kevin Fiala",
+    "playerId": 8477942
   },
   {
-    "playerName": "Nicklas Backstrom",
-    "playerId": 8473563
+    "playerName": "Kevin Hayes",
+    "playerId": 8475763
   },
   {
-    "playerName": "Anthony Beauvillier",
-    "playerId": 8478463
+    "playerName": "Kevin Labanc",
+    "playerId": 8478099
   },
   {
-    "playerName": "Nic Dowd",
-    "playerId": 8475343
+    "playerName": "Kevin Lankinen",
+    "playerId": 8480947
   },
   {
-    "playerName": "Pierre-Luc Dubois",
-    "playerId": 8479400
+    "playerName": "Kevin Rooney",
+    "playerId": 8479291
   },
   {
-    "playerName": "Brandon Duhaime",
-    "playerId": 8479520
+    "playerName": "Kevin Stenlund",
+    "playerId": 8478831
   },
   {
-    "playerName": "Lars Eller",
-    "playerId": 8474189
+    "playerName": "Kiefer Sherwood",
+    "playerId": 8480748
   },
   {
-    "playerName": "Ethen Frank",
-    "playerId": 8483573
+    "playerName": "Kirby Dach",
+    "playerId": 8481523
   },
   {
-    "playerName": "Ryan Leonard",
-    "playerId": 8484186
+    "playerName": "Kirill Kaprizov",
+    "playerId": 8478864
   },
   {
-    "playerName": "Andrew Mangiapane",
-    "playerId": 8478233
+    "playerName": "Kirill Marchenko",
+    "playerId": 8480893
   },
   {
-    "playerName": "Connor McMichael",
-    "playerId": 8481580
+    "playerName": "Klim Kostin",
+    "playerId": 8480011
   },
   {
-    "playerName": "Sonny Milano",
-    "playerId": 8477947
+    "playerName": "Konsta Helenius",
+    "playerId": 8484797
   },
   {
-    "playerName": "T.J. Oshie",
-    "playerId": 8471698
+    "playerName": "Kris Letang",
+    "playerId": 8471724
   },
   {
-    "playerName": "Alex Ovechkin",
-    "playerId": 8471214
+    "playerName": "Kurtis MacDermid",
+    "playerId": 8477073
   },
   {
-    "playerName": "Aliaksei Protas",
-    "playerId": 8481656
-  },
-  {
-    "playerName": "Taylor Raddysh",
-    "playerId": 8479390
-  },
-  {
-    "playerName": "Dylan Strome",
-    "playerId": 8478440
-  },
-  {
-    "playerName": "Tom Wilson",
-    "playerId": 8476880
-  },
-  {
-    "playerName": "Alexander Alexeyev",
-    "playerId": 8480823
-  },
-  {
-    "playerName": "Ethan Bear",
-    "playerId": 8478451
-  },
-  {
-    "playerName": "John Carlson",
-    "playerId": 8474590
-  },
-  {
-    "playerName": "Jakob Chychrun",
-    "playerId": 8479345
-  },
-  {
-    "playerName": "Martin Fehérváry",
-    "playerId": 8480796
-  },
-  {
-    "playerName": "Dylan McIlrath",
-    "playerId": 8475795
-  },
-  {
-    "playerName": "Matt Roy",
-    "playerId": 8478911
-  },
-  {
-    "playerName": "Rasmus Sandin",
-    "playerId": 8480873
-  },
-  {
-    "playerName": "Trevor van Riemsdyk",
-    "playerId": 8477845
-  },
-  {
-    "playerName": "Charlie Lindgren",
-    "playerId": 8479292
-  },
-  {
-    "playerName": "Clay Stevenson",
-    "playerId": 8483532
-  },
-  {
-    "playerName": "Logan Thompson",
-    "playerId": 8480313
-  },
-  {
-    "playerName": "Jaret Anderson-Dolan",
-    "playerId": 8479994
-  },
-  {
-    "playerName": "Mason Appleton",
-    "playerId": 8478891
-  },
-  {
-    "playerName": "Morgan Barron",
-    "playerId": 8480289
+    "playerName": "Kyle Burroughs",
+    "playerId": 8477335
   },
   {
     "playerName": "Kyle Connor",
     "playerId": 8478398
   },
   {
-    "playerName": "Nikolaj Ehlers",
-    "playerId": 8477940
+    "playerName": "Kyle MacLean",
+    "playerId": 8481237
   },
   {
-    "playerName": "David Gustafsson",
-    "playerId": 8481019
+    "playerName": "Kyle Palmieri",
+    "playerId": 8475151
   },
   {
-    "playerName": "Alex Iafallo",
-    "playerId": 8480113
+    "playerName": "Landon Slaggert",
+    "playerId": 8482172
   },
   {
-    "playerName": "Axel Jonsson-Fjallby",
-    "playerId": 8479536
+    "playerName": "Lane Hutson",
+    "playerId": 8483457
   },
   {
-    "playerName": "Rasmus Kupari",
-    "playerId": 8480845
+    "playerName": "Lars Eller",
+    "playerId": 8474189
   },
   {
-    "playerName": "Adam Lowry",
-    "playerId": 8476392
+    "playerName": "Lawson Crouse",
+    "playerId": 8478474
   },
   {
-    "playerName": "Vladislav Namestnikov",
-    "playerId": 8476480
+    "playerName": "Leo Carlsson",
+    "playerId": 8484153
   },
   {
-    "playerName": "Nino Niederreiter",
-    "playerId": 8475799
+    "playerName": "Leon Draisaitl",
+    "playerId": 8477934
   },
   {
-    "playerName": "Cole Perfetti",
-    "playerId": 8482149
+    "playerName": "Liam O'Brien",
+    "playerId": 8477070
   },
   {
-    "playerName": "Mark Scheifele",
-    "playerId": 8476460
+    "playerName": "Liam Ohgren",
+    "playerId": 8483499
   },
   {
-    "playerName": "Mason Shaw",
-    "playerId": 8479972
+    "playerName": "Lian Bichsel",
+    "playerId": 8483425
   },
   {
-    "playerName": "Brandon Tanev",
-    "playerId": 8479293
+    "playerName": "Linus Karlsson",
+    "playerId": 8481024
   },
   {
-    "playerName": "Dominic Toninato",
-    "playerId": 8476952
+    "playerName": "Linus Ullmark",
+    "playerId": 8476999
   },
   {
-    "playerName": "Gabriel Vilardi",
-    "playerId": 8480014
+    "playerName": "Logan Cooley",
+    "playerId": 8483431
   },
   {
-    "playerName": "Dylan Coghlan",
-    "playerId": 8479639
+    "playerName": "Logan Couture",
+    "playerId": 8474053
   },
   {
-    "playerName": "Dylan DeMelo",
-    "playerId": 8476331
+    "playerName": "Logan Mailloux",
+    "playerId": 8482733
   },
   {
-    "playerName": "Haydn Fleury",
-    "playerId": 8477938
+    "playerName": "Logan O'Connor",
+    "playerId": 8481186
   },
   {
-    "playerName": "Ville Heinola",
-    "playerId": 8481572
-  },
-  {
-    "playerName": "Colin Miller",
-    "playerId": 8476525
-  },
-  {
-    "playerName": "Josh Morrissey",
-    "playerId": 8477504
-  },
-  {
-    "playerName": "Isaak Phillips",
-    "playerId": 8482192
-  },
-  {
-    "playerName": "Neal Pionk",
-    "playerId": 8480145
-  },
-  {
-    "playerName": "Elias Salomonsson",
-    "playerId": 8483510
-  },
-  {
-    "playerName": "Dylan Samberg",
-    "playerId": 8480049
-  },
-  {
-    "playerName": "Luke Schenn",
-    "playerId": 8474568
+    "playerName": "Logan Stankoven",
+    "playerId": 8482702
   },
   {
     "playerName": "Logan Stanley",
     "playerId": 8479378
   },
   {
-    "playerName": "Eric Comrie",
-    "playerId": 8477480
+    "playerName": "Logan Thompson",
+    "playerId": 8480313
   },
   {
-    "playerName": "Chris Driedger",
-    "playerId": 8476904
+    "playerName": "Louis Crevier",
+    "playerId": 8481806
   },
   {
-    "playerName": "Connor Hellebuyck",
-    "playerId": 8476945
+    "playerName": "Luca Cagnoni",
+    "playerId": 8484152
+  },
+  {
+    "playerName": "Luca Del Bel Belluz",
+    "playerId": 8483432
+  },
+  {
+    "playerName": "Lucas Glendening",
+    "playerId": 8476822
+  },
+  {
+    "playerName": "Lucas Raymond",
+    "playerId": 8482078
+  },
+  {
+    "playerName": "Lukas Dostal",
+    "playerId": 8480843
+  },
+  {
+    "playerName": "Lukas Reichel",
+    "playerId": 8482117
+  },
+  {
+    "playerName": "Luke Evangelista",
+    "playerId": 8482146
+  },
+  {
+    "playerName": "Luke Hughes",
+    "playerId": 8482684
+  },
+  {
+    "playerName": "Luke Kunin",
+    "playerId": 8479316
+  },
+  {
+    "playerName": "Luke Schenn",
+    "playerId": 8474568
+  },
+  {
+    "playerName": "Mackenzie Blackwood",
+    "playerId": 8478406
+  },
+  {
+    "playerName": "MacKenzie Weegar",
+    "playerId": 8477346
+  },
+  {
+    "playerName": "Mackie Samoskevich",
+    "playerId": 8482713
+  },
+  {
+    "playerName": "Macklin Celebrini",
+    "playerId": 8484801
+  },
+  {
+    "playerName": "Maksim Tsyplakov",
+    "playerId": 8484958
+  },
+  {
+    "playerName": "Marat Khusnutdinov",
+    "playerId": 8482177
+  },
+  {
+    "playerName": "Marc Gatcomb",
+    "playerId": 8483553
+  },
+  {
+    "playerName": "Marc McLaughlin",
+    "playerId": 8483397
+  },
+  {
+    "playerName": "Marc-Andre Fleury",
+    "playerId": 8470594
+  },
+  {
+    "playerName": "Marc-Edouard Vlasic",
+    "playerId": 8471709
+  },
+  {
+    "playerName": "Marco Kasper",
+    "playerId": 8483464
+  },
+  {
+    "playerName": "Marco Rossi",
+    "playerId": 8482079
+  },
+  {
+    "playerName": "Marcus Foligno",
+    "playerId": 8475220
+  },
+  {
+    "playerName": "Marcus Hogberg",
+    "playerId": 8477405
+  },
+  {
+    "playerName": "Marcus Johansson",
+    "playerId": 8475149
+  },
+  {
+    "playerName": "Marcus Pettersson",
+    "playerId": 8477969
+  },
+  {
+    "playerName": "Mario Ferraro",
+    "playerId": 8479983
+  },
+  {
+    "playerName": "Mark Jankowski",
+    "playerId": 8476873
+  },
+  {
+    "playerName": "Mark Kastelic",
+    "playerId": 8480355
+  },
+  {
+    "playerName": "Mark Scheifele",
+    "playerId": 8476460
+  },
+  {
+    "playerName": "Mark Stone",
+    "playerId": 8475913
+  },
+  {
+    "playerName": "Martin Fehervary",
+    "playerId": 8480796
+  },
+  {
+    "playerName": "Martin Necas",
+    "playerId": 8480039
+  },
+  {
+    "playerName": "Martin Pospisil",
+    "playerId": 8481028
+  },
+  {
+    "playerName": "Mason Appleton",
+    "playerId": 8478891
+  },
+  {
+    "playerName": "Mason Lohrei",
+    "playerId": 8482511
+  },
+  {
+    "playerName": "Mason Marchment",
+    "playerId": 8478975
+  },
+  {
+    "playerName": "Mason McTavish",
+    "playerId": 8482745
+  },
+  {
+    "playerName": "Mason Shaw",
+    "playerId": 8479972
+  },
+  {
+    "playerName": "Mathew Barzal",
+    "playerId": 8478445
+  },
+  {
+    "playerName": "Mathew Dumba",
+    "playerId": 8476856
+  },
+  {
+    "playerName": "Mathieu Joseph",
+    "playerId": 8478472
+  },
+  {
+    "playerName": "Mathieu Olivier",
+    "playerId": 8479671
+  },
+  {
+    "playerName": "Matias Maccelli",
+    "playerId": 8481711
+  },
+  {
+    "playerName": "Mats Zuccarello",
+    "playerId": 8475692
+  },
+  {
+    "playerName": "Matt Boldy",
+    "playerId": 8481557
+  },
+  {
+    "playerName": "Matt Coronato",
+    "playerId": 8482679
+  },
+  {
+    "playerName": "Matt Duchene",
+    "playerId": 8475168
+  },
+  {
+    "playerName": "Matt Grzelcyk",
+    "playerId": 8476891
+  },
+  {
+    "playerName": "Matt Kiersted",
+    "playerId": 8482641
+  },
+  {
+    "playerName": "Matt Martin",
+    "playerId": 8474709
+  },
+  {
+    "playerName": "Matt Nieto",
+    "playerId": 8476442
+  },
+  {
+    "playerName": "Matt Rempe",
+    "playerId": 8482460
+  },
+  {
+    "playerName": "Matt Roy",
+    "playerId": 8478911
+  },
+  {
+    "playerName": "Matthew Highmore",
+    "playerId": 8478146
+  },
+  {
+    "playerName": "Matthew Kessel",
+    "playerId": 8482516
+  },
+  {
+    "playerName": "Matthew Knies",
+    "playerId": 8482720
+  },
+  {
+    "playerName": "Matthew Poitras",
+    "playerId": 8483505
+  },
+  {
+    "playerName": "Matthew Schaefer",
+    "playerId": 8485366
+  },
+  {
+    "playerName": "Matthew Tkachuk",
+    "playerId": 8479314
+  },
+  {
+    "playerName": "Matthew Wood",
+    "playerId": 8484241
+  },
+  {
+    "playerName": "Mattias Ekholm",
+    "playerId": 8475218
+  },
+  {
+    "playerName": "Mattias Janmark",
+    "playerId": 8477406
+  },
+  {
+    "playerName": "Mattias Samuelsson",
+    "playerId": 8480807
+  },
+  {
+    "playerName": "Matty Beniers",
+    "playerId": 8482665
+  },
+  {
+    "playerName": "Matvei Gridin",
+    "playerId": 8484860
+  },
+  {
+    "playerName": "Matvei Michkov",
+    "playerId": 8484387
+  },
+  {
+    "playerName": "Matyas Sapovaliv",
+    "playerId": 8483511
+  },
+  {
+    "playerName": "Mavrik Bourque",
+    "playerId": 8482145
+  },
+  {
+    "playerName": "Max Crozier",
+    "playerId": 8481719
+  },
+  {
+    "playerName": "Max Domi",
+    "playerId": 8477503
+  },
+  {
+    "playerName": "Max Jones",
+    "playerId": 8479368
+  },
+  {
+    "playerName": "Max Pacioretty",
+    "playerId": 8474157
+  },
+  {
+    "playerName": "Max Sasson",
+    "playerId": 8484136
+  },
+  {
+    "playerName": "Maxim Shabanov",
+    "playerId": 8485702
+  },
+  {
+    "playerName": "Michael Amadio",
+    "playerId": 8478020
+  },
+  {
+    "playerName": "Michael Brandsegg-Nygård",
+    "playerId": 8484794
+  },
+  {
+    "playerName": "Michael Bunting",
+    "playerId": 8478047
+  },
+  {
+    "playerName": "Michael Carcone",
+    "playerId": 8479619
+  },
+  {
+    "playerName": "Michael Eyssimont",
+    "playerId": 8479591
+  },
+  {
+    "playerName": "Michael Kesselring",
+    "playerId": 8480891
+  },
+  {
+    "playerName": "Michael McCarron",
+    "playerId": 8477446
+  },
+  {
+    "playerName": "Michael Misa",
+    "playerId": 8485402
+  },
+  {
+    "playerName": "Michael Pezzetta",
+    "playerId": 8479543
+  },
+  {
+    "playerName": "Michael Rasmussen",
+    "playerId": 8479992
+  },
+  {
+    "playerName": "Mika Zibanejad",
+    "playerId": 8476459
+  },
+  {
+    "playerName": "Mikael Backlund",
+    "playerId": 8474150
+  },
+  {
+    "playerName": "Mikael Granlund",
+    "playerId": 8475798
+  },
+  {
+    "playerName": "Mike Hardman",
+    "playerId": 8482635
+  },
+  {
+    "playerName": "Mike Matheson",
+    "playerId": 8476875
+  },
+  {
+    "playerName": "Mike Reilly",
+    "playerId": 8476422
+  },
+  {
+    "playerName": "Mikey Anderson",
+    "playerId": 8479998
+  },
+  {
+    "playerName": "Mikhail Sergachev",
+    "playerId": 8479410
+  },
+  {
+    "playerName": "Mikko Rantanen",
+    "playerId": 8478420
+  },
+  {
+    "playerName": "Miles Wood",
+    "playerId": 8477425
+  },
+  {
+    "playerName": "Miro Heiskanen",
+    "playerId": 8480036
+  },
+  {
+    "playerName": "Mitch Marner",
+    "playerId": 8478483
+  },
+  {
+    "playerName": "Mitchell Chaffee",
+    "playerId": 8482070
+  },
+  {
+    "playerName": "Morgan Barron",
+    "playerId": 8480289
+  },
+  {
+    "playerName": "Morgan Frost",
+    "playerId": 8480028
+  },
+  {
+    "playerName": "Morgan Geekie",
+    "playerId": 8479987
+  },
+  {
+    "playerName": "Morgan Rielly",
+    "playerId": 8476853
+  },
+  {
+    "playerName": "Moritz Seider",
+    "playerId": 8481542
+  },
+  {
+    "playerName": "Nate Danielson",
+    "playerId": 8484160
+  },
+  {
+    "playerName": "Nate Schmidt",
+    "playerId": 8477220
+  },
+  {
+    "playerName": "Nathan Bastian",
+    "playerId": 8479414
+  },
+  {
+    "playerName": "Nathan Légaré",
+    "playerId": 8481594
+  },
+  {
+    "playerName": "Nathan MacKinnon",
+    "playerId": 8477492
+  },
+  {
+    "playerName": "Nathan Walker",
+    "playerId": 8477573
+  },
+  {
+    "playerName": "Nazem Kadri",
+    "playerId": 8475172
+  },
+  {
+    "playerName": "Neal Pionk",
+    "playerId": 8480145
+  },
+  {
+    "playerName": "Nic Dowd",
+    "playerId": 8475343
+  },
+  {
+    "playerName": "Nick Blankenburg",
+    "playerId": 8483565
+  },
+  {
+    "playerName": "Nick Cousins",
+    "playerId": 8476393
+  },
+  {
+    "playerName": "Nick DeSimone",
+    "playerId": 8480084
+  },
+  {
+    "playerName": "Nick Foligno",
+    "playerId": 8473422
+  },
+  {
+    "playerName": "Nick Jensen",
+    "playerId": 8475324
+  },
+  {
+    "playerName": "Nick Leddy",
+    "playerId": 8475181
+  },
+  {
+    "playerName": "Nick Paul",
+    "playerId": 8477426
+  },
+  {
+    "playerName": "Nick Perbix",
+    "playerId": 8480246
+  },
+  {
+    "playerName": "Nick Robertson",
+    "playerId": 8481582
+  },
+  {
+    "playerName": "Nick Schmaltz",
+    "playerId": 8477951
+  },
+  {
+    "playerName": "Nick Seeler",
+    "playerId": 8476372
+  },
+  {
+    "playerName": "Nick Suzuki",
+    "playerId": 8480018
+  },
+  {
+    "playerName": "Nicklas Backstrom",
+    "playerId": 8473563
+  },
+  {
+    "playerName": "Nico Daws",
+    "playerId": 8482076
+  },
+  {
+    "playerName": "Nico Hischier",
+    "playerId": 8480002
+  },
+  {
+    "playerName": "Nico Sturm",
+    "playerId": 8481477
+  },
+  {
+    "playerName": "Nicolas Aube-Kubel",
+    "playerId": 8477979
+  },
+  {
+    "playerName": "Nicolas Deslauriers",
+    "playerId": 8475235
+  },
+  {
+    "playerName": "Nicolas Hague",
+    "playerId": 8479980
+  },
+  {
+    "playerName": "Nicolas Roy",
+    "playerId": 8478462
+  },
+  {
+    "playerName": "Nikita Kucherov",
+    "playerId": 8476453
+  },
+  {
+    "playerName": "Nikita Nesterenko",
+    "playerId": 8481754
+  },
+  {
+    "playerName": "Nikita Zadorov",
+    "playerId": 8477507
+  },
+  {
+    "playerName": "Niko Mikkola",
+    "playerId": 8478859
+  },
+  {
+    "playerName": "Nikolai Kovalenko",
+    "playerId": 8481042
+  },
+  {
+    "playerName": "Nikolaj Ehlers",
+    "playerId": 8477940
+  },
+  {
+    "playerName": "Nikolas Matinpalo",
+    "playerId": 8484321
+  },
+  {
+    "playerName": "Nils Aman",
+    "playerId": 8482496
+  },
+  {
+    "playerName": "Nils Hoglander",
+    "playerId": 8481535
+  },
+  {
+    "playerName": "Nils Lundkvist",
+    "playerId": 8480878
+  },
+  {
+    "playerName": "Nino Niederreiter",
+    "playerId": 8475799
+  },
+  {
+    "playerName": "Noah Cates",
+    "playerId": 8480220
+  },
+  {
+    "playerName": "Noah Dobson",
+    "playerId": 8480865
+  },
+  {
+    "playerName": "Noah Gregor",
+    "playerId": 8479393
+  },
+  {
+    "playerName": "Noah Hanifin",
+    "playerId": 8478396
+  },
+  {
+    "playerName": "Noah Juulsen",
+    "playerId": 8478454
+  },
+  {
+    "playerName": "Noah Laba",
+    "playerId": 8483690
+  },
+  {
+    "playerName": "Noah Ostlund",
+    "playerId": 8483500
+  },
+  {
+    "playerName": "Noah Warren",
+    "playerId": 8483521
+  },
+  {
+    "playerName": "Noel Acciari",
+    "playerId": 8478569
+  },
+  {
+    "playerName": "Nolan Allan",
+    "playerId": 8482700
+  },
+  {
+    "playerName": "Nolan Foote",
+    "playerId": 8481518
+  },
+  {
+    "playerName": "Olen Zellweger",
+    "playerId": 8482803
+  },
+  {
+    "playerName": "Oliver Bjorkstrand",
+    "playerId": 8477416
+  },
+  {
+    "playerName": "Oliver Bonk",
+    "playerId": 8484148
+  },
+  {
+    "playerName": "Oliver Ekman-Larsson",
+    "playerId": 8475171
+  },
+  {
+    "playerName": "Oliver Kapanen",
+    "playerId": 8482775
+  },
+  {
+    "playerName": "Oliver Kylington",
+    "playerId": 8478430
+  },
+  {
+    "playerName": "Oliver Moore",
+    "playerId": 8484197
+  },
+  {
+    "playerName": "Olivier Rodrigue",
+    "playerId": 8480885
+  },
+  {
+    "playerName": "Olli Maatta",
+    "playerId": 8476874
+  },
+  {
+    "playerName": "Ondrej Palat",
+    "playerId": 8476292
+  },
+  {
+    "playerName": "Oskar Bäck",
+    "playerId": 8480840
+  },
+  {
+    "playerName": "Oskar Sundqvist",
+    "playerId": 8476897
+  },
+  {
+    "playerName": "Owen Beck",
+    "playerId": 8483424
+  },
+  {
+    "playerName": "Owen Michaels",
+    "playerId": 8486161
+  },
+  {
+    "playerName": "Owen Power",
+    "playerId": 8482671
+  },
+  {
+    "playerName": "Owen Tippett",
+    "playerId": 8480015
+  },
+  {
+    "playerName": "P.O Joseph",
+    "playerId": 8480058
+  },
+  {
+    "playerName": "Parker Kelly",
+    "playerId": 8480448
+  },
+  {
+    "playerName": "Parker Wotherspoon",
+    "playerId": 8478450
+  },
+  {
+    "playerName": "Patrick Kane",
+    "playerId": 8474141
+  },
+  {
+    "playerName": "Patrick Maroon",
+    "playerId": 8474034
+  },
+  {
+    "playerName": "Patrik Laine",
+    "playerId": 8479339
+  },
+  {
+    "playerName": "Paul Cotter",
+    "playerId": 8481032
+  },
+  {
+    "playerName": "Pavel Buchnevich",
+    "playerId": 8477402
+  },
+  {
+    "playerName": "Pavel Dorofeyev",
+    "playerId": 8481604
+  },
+  {
+    "playerName": "Pavel Mintyukov",
+    "playerId": 8483490
+  },
+  {
+    "playerName": "Pavel Zacha",
+    "playerId": 8478401
+  },
+  {
+    "playerName": "Petr Mrazek",
+    "playerId": 8475852
+  },
+  {
+    "playerName": "Peyton Krebs",
+    "playerId": 8481522
+  },
+  {
+    "playerName": "Philip Broberg",
+    "playerId": 8481598
+  },
+  {
+    "playerName": "Philip Tomasino",
+    "playerId": 8481577
+  },
+  {
+    "playerName": "Philipp Grubauer",
+    "playerId": 8475831
+  },
+  {
+    "playerName": "Philipp Kurashev",
+    "playerId": 8480798
+  },
+  {
+    "playerName": "Philippe Myers",
+    "playerId": 8479026
+  },
+  {
+    "playerName": "Phillip Danault",
+    "playerId": 8476479
+  },
+  {
+    "playerName": "Pierre Engvall",
+    "playerId": 8478115
+  },
+  {
+    "playerName": "Pierre-Luc Dubois",
+    "playerId": 8479400
+  },
+  {
+    "playerName": "Pius Suter",
+    "playerId": 8480459
+  },
+  {
+    "playerName": "Pontus Holmberg",
+    "playerId": 8480995
+  },
+  {
+    "playerName": "Porter Martone",
+    "playerId": 8485406
+  },
+  {
+    "playerName": "Pyotr Kochetkov",
+    "playerId": 8481611
+  },
+  {
+    "playerName": "Quinn Hughes",
+    "playerId": 8480800
+  },
+  {
+    "playerName": "Quinton Byfield",
+    "playerId": 8482124
+  },
+  {
+    "playerName": "Radek Faksa",
+    "playerId": 8476889
+  },
+  {
+    "playerName": "Radko Gudas",
+    "playerId": 8475462
+  },
+  {
+    "playerName": "Raphael Lavoie",
+    "playerId": 8481534
+  },
+  {
+    "playerName": "Rasmus Andersson",
+    "playerId": 8478397
+  },
+  {
+    "playerName": "Rasmus Dahlin",
+    "playerId": 8480839
+  },
+  {
+    "playerName": "Rasmus Kupari",
+    "playerId": 8480845
+  },
+  {
+    "playerName": "Rasmus Ristolainen",
+    "playerId": 8477499
+  },
+  {
+    "playerName": "Rasmus Sandin",
+    "playerId": 8480873
+  },
+  {
+    "playerName": "Reid Schaefer",
+    "playerId": 8483513
+  },
+  {
+    "playerName": "Reilly Smith",
+    "playerId": 8475191
+  },
+  {
+    "playerName": "Rickard Rakell",
+    "playerId": 8476483
+  },
+  {
+    "playerName": "Ridly Greig",
+    "playerId": 8482092
+  },
+  {
+    "playerName": "Riley Stillman",
+    "playerId": 8479388
+  },
+  {
+    "playerName": "Robby Fabbri",
+    "playerId": 8477952
+  },
+  {
+    "playerName": "Robert Hagg",
+    "playerId": 8477462
+  },
+  {
+    "playerName": "Robert Thomas",
+    "playerId": 8480023
+  },
+  {
+    "playerName": "Roger McQueen",
+    "playerId": 8485400
+  },
+  {
+    "playerName": "Roman Josi",
+    "playerId": 8474600
+  },
+  {
+    "playerName": "Roman Kantserov",
+    "playerId": 8484390
+  },
+  {
+    "playerName": "Roope Hintz",
+    "playerId": 8478449
+  },
+  {
+    "playerName": "Ross Colton",
+    "playerId": 8479525
+  },
+  {
+    "playerName": "Ross Johnston",
+    "playerId": 8477527
+  },
+  {
+    "playerName": "Rutger McGroarty",
+    "playerId": 8483487
+  },
+  {
+    "playerName": "Ryan Donato",
+    "playerId": 8477987
+  },
+  {
+    "playerName": "Ryan Ellis",
+    "playerId": 8475176
+  },
+  {
+    "playerName": "Ryan Graves",
+    "playerId": 8477435
+  },
+  {
+    "playerName": "Ryan Greene",
+    "playerId": 8483450
+  },
+  {
+    "playerName": "Ryan Hartman",
+    "playerId": 8477451
+  },
+  {
+    "playerName": "Ryan Leonard",
+    "playerId": 8484186
+  },
+  {
+    "playerName": "Ryan Lindgren",
+    "playerId": 8479324
+  },
+  {
+    "playerName": "Ryan Lomberg",
+    "playerId": 8479066
+  },
+  {
+    "playerName": "Ryan McDonagh",
+    "playerId": 8474151
+  },
+  {
+    "playerName": "Ryan McLeod",
+    "playerId": 8480802
+  },
+  {
+    "playerName": "Ryan Nugent-Hopkins",
+    "playerId": 8476454
+  },
+  {
+    "playerName": "Ryan O'Reilly",
+    "playerId": 8475158
+  },
+  {
+    "playerName": "Ryan Poehling",
+    "playerId": 8480068
+  },
+  {
+    "playerName": "Ryan Pulock",
+    "playerId": 8477506
+  },
+  {
+    "playerName": "Ryan Reaves",
+    "playerId": 8471817
+  },
+  {
+    "playerName": "Ryan Shea",
+    "playerId": 8478854
+  },
+  {
+    "playerName": "Ryan Strome",
+    "playerId": 8476458
+  },
+  {
+    "playerName": "Ryan Suter",
+    "playerId": 8470600
+  },
+  {
+    "playerName": "Ryan Winterton",
+    "playerId": 8482751
+  },
+  {
+    "playerName": "Ryker Evans",
+    "playerId": 8482858
+  },
+  {
+    "playerName": "Sam Bennett",
+    "playerId": 8477935
+  },
+  {
+    "playerName": "Sam Carrick",
+    "playerId": 8475842
+  },
+  {
+    "playerName": "Sam Colangelo",
+    "playerId": 8482118
+  },
+  {
+    "playerName": "Sam Dickinson",
+    "playerId": 8484806
+  },
+  {
+    "playerName": "Sam Lafferty",
+    "playerId": 8478043
+  },
+  {
+    "playerName": "Sam Malinski",
+    "playerId": 8484258
+  },
+  {
+    "playerName": "Sam Montembeault",
+    "playerId": 8478470
+  },
+  {
+    "playerName": "Sam O'Reilly",
+    "playerId": 8484770
+  },
+  {
+    "playerName": "Sam Reinhart",
+    "playerId": 8477933
+  },
+  {
+    "playerName": "Sam Rinzel",
+    "playerId": 8483506
+  },
+  {
+    "playerName": "Sam Steel",
+    "playerId": 8479351
+  },
+  {
+    "playerName": "Samuel Ersson",
+    "playerId": 8481035
+  },
+  {
+    "playerName": "Samuel Girard",
+    "playerId": 8479398
+  },
+  {
+    "playerName": "Samuel Helenius",
+    "playerId": 8482726
+  },
+  {
+    "playerName": "Sandis Vilmanis",
+    "playerId": 8483771
+  },
+  {
+    "playerName": "Scott Laughton",
+    "playerId": 8476872
+  },
+  {
+    "playerName": "Scott Mayfield",
+    "playerId": 8476429
+  },
+  {
+    "playerName": "Scott Morrow",
+    "playerId": 8482666
+  },
+  {
+    "playerName": "Scott Perunovich",
+    "playerId": 8481059
+  },
+  {
+    "playerName": "Scott Sabourin",
+    "playerId": 8477149
+  },
+  {
+    "playerName": "Scott Wedgewood",
+    "playerId": 8475809
+  },
+  {
+    "playerName": "Seamus Casey",
+    "playerId": 8483429
+  },
+  {
+    "playerName": "Sean Couturier",
+    "playerId": 8476461
+  },
+  {
+    "playerName": "Sean Durzi",
+    "playerId": 8480434
+  },
+  {
+    "playerName": "Sean Kuraly",
+    "playerId": 8476374
+  },
+  {
+    "playerName": "Sean Monahan",
+    "playerId": 8477497
+  },
+  {
+    "playerName": "Sean Walker",
+    "playerId": 8480336
+  },
+  {
+    "playerName": "Sebastian Aho",
+    "playerId": 8478427
+  },
+  {
+    "playerName": "Semyon Varlamov",
+    "playerId": 8473575
+  },
+  {
+    "playerName": "Sergei Bobrovsky",
+    "playerId": 8475683
+  },
+  {
+    "playerName": "Seth Jarvis",
+    "playerId": 8482093
+  },
+  {
+    "playerName": "Seth Jones",
+    "playerId": 8477495
+  },
+  {
+    "playerName": "Shakir Mukhamadullin",
+    "playerId": 8482166
+  },
+  {
+    "playerName": "Shane Pinto",
+    "playerId": 8481596
+  },
+  {
+    "playerName": "Shane Wright",
+    "playerId": 8483524
+  },
+  {
+    "playerName": "Shayne Gostisbehere",
+    "playerId": 8476906
+  },
+  {
+    "playerName": "Shea Theodore",
+    "playerId": 8477447
+  },
+  {
+    "playerName": "Sheldon Dries",
+    "playerId": 8480326
+  },
+  {
+    "playerName": "Sidney Crosby",
+    "playerId": 8471675
+  },
+  {
+    "playerName": "Simon Benoit",
+    "playerId": 8481122
+  },
+  {
+    "playerName": "Simon Edvinsson",
+    "playerId": 8482762
+  },
+  {
+    "playerName": "Simon Holmstrom",
+    "playerId": 8481601
+  },
+  {
+    "playerName": "Simon Nemec",
+    "playerId": 8483495
+  },
+  {
+    "playerName": "Sonny Milano",
+    "playerId": 8477947
+  },
+  {
+    "playerName": "Spencer Knight",
+    "playerId": 8481519
+  },
+  {
+    "playerName": "Spencer Stastney",
+    "playerId": 8481056
+  },
+  {
+    "playerName": "Stefan Noesen",
+    "playerId": 8476474
+  },
+  {
+    "playerName": "Stephen Halliday",
+    "playerId": 8483676
+  },
+  {
+    "playerName": "Steven Lorentz",
+    "playerId": 8478904
+  },
+  {
+    "playerName": "Steven Stamkos",
+    "playerId": 8474564
+  },
+  {
+    "playerName": "Stuart Skinner",
+    "playerId": 8479973
+  },
+  {
+    "playerName": "T.J. Hughes",
+    "playerId": 8486171
+  },
+  {
+    "playerName": "T.J. Oshie",
+    "playerId": 8471698
+  },
+  {
+    "playerName": "Tage Thompson",
+    "playerId": 8479420
+  },
+  {
+    "playerName": "Tanner Jeannot",
+    "playerId": 8479661
+  },
+  {
+    "playerName": "Tanner Laczynski",
+    "playerId": 8479550
+  },
+  {
+    "playerName": "Tanner Pearson",
+    "playerId": 8476871
+  },
+  {
+    "playerName": "Taylor Hall",
+    "playerId": 8475791
+  },
+  {
+    "playerName": "Taylor Raddysh",
+    "playerId": 8479390
+  },
+  {
+    "playerName": "Teddy Blueger",
+    "playerId": 8476927
+  },
+  {
+    "playerName": "Teuvo Teravainen",
+    "playerId": 8476882
+  },
+  {
+    "playerName": "Thatcher Demko",
+    "playerId": 8477967
+  },
+  {
+    "playerName": "Thomas Bordeleau",
+    "playerId": 8482133
+  },
+  {
+    "playerName": "Thomas Chabot",
+    "playerId": 8478469
+  },
+  {
+    "playerName": "Thomas Harley",
+    "playerId": 8481581
+  },
+  {
+    "playerName": "Tim Stützle",
+    "playerId": 8482116
+  },
+  {
+    "playerName": "Tim Washe",
+    "playerId": 8485512
+  },
+  {
+    "playerName": "Timo Meier",
+    "playerId": 8478414
+  },
+  {
+    "playerName": "Timothy Liljegren",
+    "playerId": 8480043
+  },
+  {
+    "playerName": "TJ Brodie",
+    "playerId": 8474673
+  },
+  {
+    "playerName": "Tom Willander",
+    "playerId": 8484240
+  },
+  {
+    "playerName": "Tom Wilson",
+    "playerId": 8476880
+  },
+  {
+    "playerName": "Tomas Hertl",
+    "playerId": 8476881
+  },
+  {
+    "playerName": "Tomas Nosek",
+    "playerId": 8477931
+  },
+  {
+    "playerName": "Tomas Tatar",
+    "playerId": 8475193
+  },
+  {
+    "playerName": "Tommy Novak",
+    "playerId": 8478438
+  },
+  {
+    "playerName": "Tony DeAngelo",
+    "playerId": 8477950
+  },
+  {
+    "playerName": "Topias Vilen",
+    "playerId": 8482873
+  },
+  {
+    "playerName": "Travis Boyd",
+    "playerId": 8476329
+  },
+  {
+    "playerName": "Travis Hamonic",
+    "playerId": 8474612
+  },
+  {
+    "playerName": "Travis Konecny",
+    "playerId": 8478439
+  },
+  {
+    "playerName": "Travis Mitchell",
+    "playerId": 8484262
+  },
+  {
+    "playerName": "Travis Sanheim",
+    "playerId": 8477948
+  },
+  {
+    "playerName": "Trent Frederic",
+    "playerId": 8479365
+  },
+  {
+    "playerName": "Trevor Connelly",
+    "playerId": 8484803
+  },
+  {
+    "playerName": "Trevor Lewis",
+    "playerId": 8473453
+  },
+  {
+    "playerName": "Trevor Moore",
+    "playerId": 8479675
+  },
+  {
+    "playerName": "Trevor van Riemsdyk",
+    "playerId": 8477845
+  },
+  {
+    "playerName": "Trevor Zegras",
+    "playerId": 8481533
+  },
+  {
+    "playerName": "Tristan Jarry",
+    "playerId": 8477465
+  },
+  {
+    "playerName": "Tristan Luneau",
+    "playerId": 8483482
+  },
+  {
+    "playerName": "Troy Stecher",
+    "playerId": 8479442
+  },
+  {
+    "playerName": "Troy Terry",
+    "playerId": 8478873
+  },
+  {
+    "playerName": "Ty Dellandrea",
+    "playerId": 8480848
+  },
+  {
+    "playerName": "Ty Emberson",
+    "playerId": 8480834
+  },
+  {
+    "playerName": "Tye Kartye",
+    "playerId": 8481789
+  },
+  {
+    "playerName": "Tyler Bertuzzi",
+    "playerId": 8477479
+  },
+  {
+    "playerName": "Tyler Kleven",
+    "playerId": 8482095
+  },
+  {
+    "playerName": "Tyler Motte",
+    "playerId": 8477353
+  },
+  {
+    "playerName": "Tyler Myers",
+    "playerId": 8474574
+  },
+  {
+    "playerName": "Tyler Pitlick",
+    "playerId": 8475752
+  },
+  {
+    "playerName": "Tyler Seguin",
+    "playerId": 8475794
+  },
+  {
+    "playerName": "Tyler Toffoli",
+    "playerId": 8475726
+  },
+  {
+    "playerName": "Tyler Tucker",
+    "playerId": 8481006
+  },
+  {
+    "playerName": "Tyrel Bauer",
+    "playerId": 8482459
+  },
+  {
+    "playerName": "Tyson Foerster",
+    "playerId": 8482159
+  },
+  {
+    "playerName": "Tyson Hinds",
+    "playerId": 8482731
+  },
+  {
+    "playerName": "Tyson Jost",
+    "playerId": 8479370
+  },
+  {
+    "playerName": "Tyson Kozak",
+    "playerId": 8482896
+  },
+  {
+    "playerName": "Ukko-Pekka Luukkonen",
+    "playerId": 8480045
+  },
+  {
+    "playerName": "Urho Vaakanainen",
+    "playerId": 8480001
+  },
+  {
+    "playerName": "Uvis Balinskis",
+    "playerId": 8484304
+  },
+  {
+    "playerName": "Valeri Nichushkin",
+    "playerId": 8477501
+  },
+  {
+    "playerName": "Vasily Podkolzin",
+    "playerId": 8481617
+  },
+  {
+    "playerName": "Victor Eklund",
+    "playerId": 8485388
+  },
+  {
+    "playerName": "Victor Hedman",
+    "playerId": 8475167
+  },
+  {
+    "playerName": "Victor Olofsson",
+    "playerId": 8478109
+  },
+  {
+    "playerName": "Viggo Björck",
+    "playerId": 8486025
+  },
+  {
+    "playerName": "Viktor Arvidsson",
+    "playerId": 8478042
+  },
+  {
+    "playerName": "Ville Heinola",
+    "playerId": 8481572
+  },
+  {
+    "playerName": "Ville Koivunen",
+    "playerId": 8482758
+  },
+  {
+    "playerName": "Ville Ottavainen",
+    "playerId": 8482866
+  },
+  {
+    "playerName": "Vince Dunn",
+    "playerId": 8478407
+  },
+  {
+    "playerName": "Vincent Desharnais",
+    "playerId": 8479576
+  },
+  {
+    "playerName": "Vincent Trocheck",
+    "playerId": 8476389
+  },
+  {
+    "playerName": "Vinnie Hinostroza",
+    "playerId": 8476994
+  },
+  {
+    "playerName": "Vitali Pinchuk",
+    "playerId": 8486189
+  },
+  {
+    "playerName": "Vitek Vanecek",
+    "playerId": 8477970
+  },
+  {
+    "playerName": "Vladimir Tarasenko",
+    "playerId": 8475765
+  },
+  {
+    "playerName": "Vladislav Gavrikov",
+    "playerId": 8478882
+  },
+  {
+    "playerName": "Vladislav Kolyachonok",
+    "playerId": 8481609
+  },
+  {
+    "playerName": "Vladislav Namestnikov",
+    "playerId": 8476480
+  },
+  {
+    "playerName": "Warren Foegele",
+    "playerId": 8477998
+  },
+  {
+    "playerName": "Will Cranley",
+    "playerId": 8482205
+  },
+  {
+    "playerName": "Will Cuylle",
+    "playerId": 8482157
+  },
+  {
+    "playerName": "Will Smith",
+    "playerId": 8484227
+  },
+  {
+    "playerName": "William Borgen",
+    "playerId": 8478840
+  },
+  {
+    "playerName": "William Carrier",
+    "playerId": 8477478
+  },
+  {
+    "playerName": "William Eklund",
+    "playerId": 8482667
+  },
+  {
+    "playerName": "William Karlsson",
+    "playerId": 8476448
+  },
+  {
+    "playerName": "William Lagesson",
+    "playerId": 8478021
+  },
+  {
+    "playerName": "William Nylander",
+    "playerId": 8477939
+  },
+  {
+    "playerName": "William Wallinder",
+    "playerId": 8482171
+  },
+  {
+    "playerName": "Wyatt Johnston",
+    "playerId": 8482740
+  },
+  {
+    "playerName": "Wyatt Kaiser",
+    "playerId": 8482176
+  },
+  {
+    "playerName": "Yakov Trenin",
+    "playerId": 8478508
+  },
+  {
+    "playerName": "Yan Kuznetsov",
+    "playerId": 8482165
+  },
+  {
+    "playerName": "Yanni Gourde",
+    "playerId": 8476826
+  },
+  {
+    "playerName": "Yegor Sharangovich",
+    "playerId": 8481068
+  },
+  {
+    "playerName": "Zac Jones",
+    "playerId": 8481708
+  },
+  {
+    "playerName": "Zach Benson",
+    "playerId": 8484145
+  },
+  {
+    "playerName": "Zach Bogosian",
+    "playerId": 8474567
+  },
+  {
+    "playerName": "Zach Hyman",
+    "playerId": 8475786
+  },
+  {
+    "playerName": "Zach Metsa",
+    "playerId": 8484305
+  },
+  {
+    "playerName": "Zach Werenski",
+    "playerId": 8478460
+  },
+  {
+    "playerName": "Zach Whitecloud",
+    "playerId": 8480727
+  },
+  {
+    "playerName": "Zachary Aston-Reese",
+    "playerId": 8479944
+  },
+  {
+    "playerName": "Zachary Bolduc",
+    "playerId": 8482737
+  },
+  {
+    "playerName": "Zachary L'Heureux",
+    "playerId": 8482742
+  },
+  {
+    "playerName": "Zack MacEwen",
+    "playerId": 8479772
+  },
+  {
+    "playerName": "Zack Ostapchuk",
+    "playerId": 8482859
+  },
+  {
+    "playerName": "Zayne Parekh",
+    "playerId": 8484768
+  },
+  {
+    "playerName": "Zeev Buium",
+    "playerId": 8484798
+  },
+  {
+    "playerName": "Zemgus Girgensons",
+    "playerId": 8476878
   }
 ]
